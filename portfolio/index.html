@@ -77,6 +77,7 @@
   ]
 }
   </script>
+  <link rel="stylesheet" href="journey.css">
 </head>
 
 <body>
@@ -89,7 +90,7 @@
         </a>
           <li><a href="/portfolio/" style="color: #DCBA29;">ホーム</a></li>
           <li><a href="/portfolio/#experience">実務</a></li>
-          <li><a href="/portfolio/#app">作品</a></li>
+          <li><a href="/portfolio/#app">JOURNEY</a></li>
           <li><a href="/portfolio/#skil">スキル</a></li>
           <li><a href="/portfolio/#activity">活動</a></li>
           <li><a href="/portfolio/TrackRecord/">実績</a></li>
@@ -131,7 +132,7 @@
 <section class="hero-section">
   <div class="hero-bg-text-container">
     <div class="hero-bg-text">
-      EXPAND THE EXPERIENCE WITH AI • EXPAND THE EXPERIENCE WITH AI • EXPAND THE EXPERIENCE WITH AI • EXPAND THE EXPERIENCE WITH AI •
+      A Momment of Wonder. A Page in Someone's Story • A Momment of Wonder. A Page in Someone's Story • A Momment of Wonder. A Page in Someone's Story • A Momment of Wonder. A Page in Someone's Story •
     </div>
   </div>
   <h1 class="hero-title animate-on-scroll fade-in-up delay-1">Hello, I'm Haruki Miura</h1>
@@ -397,47 +398,39 @@
     </div>
   </section>
 
-  <section class="about" style="padding-top: 40px; padding-bottom: 0;">
-    <h2 class="TitleText">Works</h2>
-    <h2 class="TitleDetail">作品一覧</h2>
-  </section>
-  <!-- 作品の一覧 -->
-  <section class="apps-section" id="app" style="padding-top: 20px;">
-    <div class="app-grid" id="app-grid-container">
-      <!-- JS無効時または読み込み待ち時のデフォルト表示 (JS有効時は renderer により上書きされます) -->
-      <div class="app-card">
-        <a href="contents/BlockWorld_Ai.html" style="color:black; text-decoration: none;">
-          <div class="app-image-container"><img src="src/app/BlockWorld_Ai/サムネイル_12.jpg" alt="作品" decoding="async"></div>
-          <div class="app-info"><h3>BlockWorld Ai</h3><div class="app-appeal">AIと共闘する新感覚パズルRPG</div><p>パズルを学ぶ不思議なAIと共に戦うパズルRPGゲームです。</p></div>
-        </a>
-      </div>
-      <div class="app-card">
-        <a href="contents/AIDrivenFramework.html" style="color:black; text-decoration: none;">
-          <div class="app-image-container"><img src="src/app/AIDrivenFramework/Banner.png" alt="作品" decoding="async"></div>
-          <div class="app-info"><h3>AIDrivenFramework</h3><div class="app-appeal">UnityでのAI導入を革新するOSS</div><p>手軽にローカルLLMを動かすためのOSSフレームワーク</p></div>
-        </a>
-      </div>
-      <div class="app-card">
-        <a href="contents/Amevar.html" style="color:black; text-decoration: none;">
-          <div class="app-image-container"><img src="src/app/AM/サムネイル_1.jpg" alt="作品" decoding="async"></div>
-          <div class="app-info"><h3>Amevar</h3><div class="app-appeal">生物の進化と淘汰を見守るシミュレーション</div><p>大阪・関西万博 デジタル学園祭へ出展</p></div>
-        </a>
-      </div>
-        <div style="display:flex; justify-content:center; margin-top: 10px;">
-          <a
-            href="works-noscript.html"
-            style="display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding: 0 22px; border-radius: 999px; background: linear-gradient(135deg, #111827, #374151); color: #fff; font-weight: 800; text-decoration: none; box-shadow: 0 10px 24px rgba(17, 24, 39, 0.22);"
-          >
-            もっと見る
-            <span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
+  <section class="journey-library journey-preview" id="app" aria-labelledby="journey-title">
+    <div class="journey-wrap">
+      <header class="journey-heading">
+        <h2 id="journey-title" tabindex="-1">JOURNEY</h2>
+        <p>ゲーム、アプリ、実験。制作の軌跡を一ページずつ。</p>
+      </header>
+      <div class="journey-grid" id="app-grid-container">
+        <!-- JS無効時または読み込み待ち時のデフォルト表示 (JS有効時は renderer により上書きされます) -->
+        <div class="app-card">
+          <a href="contents/BlockWorld_Ai.html">
+            <span class="journey-folio">PAGE 14</span>
+            <div class="app-image-container"><img src="src/app/BlockWorld_Ai/サムネイル_12.jpg" alt="作品" decoding="async"></div>
+            <div class="app-info"><h3>BlockWorld Ai</h3><div class="app-appeal">AIと共闘する新感覚パズルRPG</div><p>パズルを学ぶ不思議なAIと共に戦うパズルRPGゲームです。</p></div>
+          </a>
+        </div>
+        <div class="app-card">
+          <a href="contents/AIDrivenFramework.html">
+            <span class="journey-folio">PAGE 13</span>
+            <div class="app-image-container"><img src="src/app/AIDrivenFramework/Banner.png" alt="作品" decoding="async"></div>
+            <div class="app-info"><h3>AIDrivenFramework</h3><div class="app-appeal">UnityでのAI導入を革新するOSS</div><p>手軽にローカルLLMを動かすためのOSSフレームワーク</p></div>
+          </a>
+        </div>
+        <div class="app-card">
+          <a href="contents/Amevar.html">
+            <span class="journey-folio">PAGE 10</span>
+            <div class="app-image-container"><img src="src/app/AM/サムネイル_1.jpg" alt="作品" decoding="async"></div>
+            <div class="app-info"><h3>Amevar</h3><div class="app-appeal">生物の進化と淘汰を見守るシミュレーション</div><p>大阪・関西万博 デジタル学園祭へ出展</p></div>
           </a>
         </div>
       </div>
+      <div id="pagination-controls" class="journey-pagination" aria-label="作品一覧のページ"></div>
+      <a class="journey-index-link" href="works-noscript.html">すべての作品を見る <span aria-hidden="true">→</span></a>
     </div>
-
-    <p style="text-align:center;margin:24px 0"><a href="works-noscript.html">ゲーム・AI・アプリの全作品を見る</a></p>
-    <div id="pagination-controls"
-      style="display:flex; justify-content:center; gap: 8px; margin-top: 35px; margin-bottom: 20px;"></div>
   </section>
 
   <!--

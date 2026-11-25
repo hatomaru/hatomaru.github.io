@@ -63,7 +63,7 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "作品一覧",
+      "name": "JOURNEY",
       "item": "https://hatomaru.github.io/portfolio/works-noscript.html"
     },
     {
@@ -75,9 +75,10 @@
   ]
 }
 </script>
+  <link rel="stylesheet" href="../journey.css">
 </head>
 
-<body>
+<body class="journey-detail">
 
     <!-- ナビゲーションバー -->
      <script>
@@ -89,6 +90,10 @@
     </script>
 
 
+  <nav class="journey-context" aria-label="作品一覧">
+    <a class="journey-return" href="../works-noscript.html">← JOURNEY</a>
+    <span class="journey-folio">PAGE 04</span>
+  </nav>
   <section id="hero" style="margin-bottom: 0px;">
     <section class="slideshow-section">
       <div class="slideshow-container">
@@ -203,7 +208,17 @@
     </script>
   <script src="../../js/scripts.js"></script>
   <script src="../../js/menu.js"></script>
-<nav aria-label="パンくずリスト" style="max-width:1100px;margin:24px auto;padding:0 20px;line-height:1.8"><a href="../">ポートフォリオ</a> / <a href="../works-noscript.html">作品一覧</a> / <span aria-current="page">SimpleMath</span></nav>
+  <nav class="journey-chapters" aria-label="作品をめくる">
+    <a class="journey-turn journey-turn--previous" href="../contents/BlockWorld.html">
+      <span>← 前のページ · 03</span>
+      <strong>BlockWorld</strong>
+    </a>
+    <a class="journey-turn journey-turn--next" href="../contents/CyberCrash.html">
+      <span>次のページ → · 05</span>
+      <strong>ナンバークラッシュゲーム CyberCrash</strong>
+    </a>
+    <a class="journey-chapter-index" href="../works-noscript.html">JOURNEY の目次へ戻る</a>
+  </nav>
 </body>
 
 </html>

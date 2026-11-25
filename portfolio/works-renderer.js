@@ -256,7 +256,9 @@ function renderWorks() {
     container.innerHTML = "";
 
     let html = "";
-    itms.forEach(work => {
+    itms.forEach((work, index) => {
+        // Page 01 starts at the oldest end of the archive.
+        const folio = String(worksData.length - startIdx - index).padStart(2, "0");
         let tagsHtml = "";
         if (work.tags) {
             work.tags.forEach(tag => {
@@ -277,7 +279,8 @@ function renderWorks() {
         let imageSrc = work.image || "src/default_thumbnail.svg";
         html += `
         <div class="app-card animate-on-scroll fade-in-up delay-1">
-          <a href="${work.link}" style="color:black; text-decoration: none;">
+          <a href="${work.link}">
+            <span class="journey-folio">PAGE ${folio}</span>
             ${authorTypeStr}
             <div class="app-image-container">
               <img src="${imageSrc}" alt="${imageAlt(work.title)}" loading="lazy" decoding="async" style="object-position: ${position};">
@@ -316,37 +319,39 @@ function renderPagination() {
     let buttonsHtml = "";
     
     const prevDisabled = currentPage === 1 ? "disabled" : "";
-    buttonsHtml += `<button class="page-btn nav-btn ${prevDisabled}" onclick="changePage(${currentPage - 1})"><span class="material-symbols-outlined" style="font-size: 18px">chevron_left</span> Prev</button>`;
+    buttonsHtml += `<button class="page-btn nav-btn" ${prevDisabled} onclick="changePage(${currentPage - 1})"><span class="material-symbols-outlined" style="font-size: 18px">chevron_left</span> Prev</button>`;
     
     for(let i = 1; i <= totalPages; i++) {
         const active = i === currentPage ? "active" : "";
-        buttonsHtml += `<button class="page-btn ${active}" onclick="changePage(${i})">${i}</button>`;
+        const current = i === currentPage ? ' aria-current="page"' : "";
+        buttonsHtml += `<button class="page-btn ${active}"${current} onclick="changePage(${i})">${i}</button>`;
     }
     
     const nextDisabled = currentPage === totalPages ? "disabled" : "";
-    buttonsHtml += `<button class="page-btn nav-btn ${nextDisabled}" onclick="changePage(${currentPage + 1})">Next <span class="material-symbols-outlined" style="font-size: 18px">chevron_right</span></button>`;
+    buttonsHtml += `<button class="page-btn nav-btn" ${nextDisabled} onclick="changePage(${currentPage + 1})">Next <span class="material-symbols-outlined" style="font-size: 18px">chevron_right</span></button>`;
     
     c.innerHTML = buttonsHtml;
 }
 
 window.changePage = function(page) {
     const totalPages = Math.ceil(worksData.length / itemsPerPage);
-    if(page < 1 || page > totalPages) return;
+    if (page < 1 || page > totalPages || page === currentPage) return;
     
     currentPage = page;
     renderWorks();
     
-    // Smooth scroll back to top of the Works section with offset
+    // Return to the JOURNEY heading after changing shelves.
     const target = document.getElementById("app");
     if (target) {
-        const offset = 140; // Offset enough to show the 'Works' title above it
+        document.getElementById("journey-title")?.focus({ preventScroll: true });
+        const offset = 88; // Leave room for the fixed navigation.
         const bodyRect = document.body.getBoundingClientRect().top;
         const elementRect = target.getBoundingClientRect().top;
         const elementPosition = elementRect - bodyRect;
         const offsetPosition = elementPosition - offset;
         window.scrollTo({
              top: offsetPosition,
-             behavior: "smooth"
+             behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth"
         });
     }
 }
