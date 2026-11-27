@@ -78,6 +78,7 @@
 }
   </script>
   <link rel="stylesheet" href="journey.css">
+  <script src="hero-background.js" defer></script>
 </head>
 
 <body>
@@ -130,10 +131,8 @@
   ================================================================
 -->
 <section class="hero-section">
-  <div class="hero-bg-text-container">
-    <div class="hero-bg-text">
-      A Momment of Wonder. A Page in Someone's Story • A Momment of Wonder. A Page in Someone's Story • A Momment of Wonder. A Page in Someone's Story • A Momment of Wonder. A Page in Someone's Story •
-    </div>
+  <div class="hero-background" aria-hidden="true">
+    <video class="hero-background-video" data-src="src/hero-reel.mp4" preload="none" muted loop playsinline></video>
   </div>
   <h1 class="hero-title animate-on-scroll fade-in-up delay-1">Hello, I'm Haruki Miura</h1>
   <p class="hero-subtitle animate-on-scroll fade-in-up delay-2">世界に驚きを、誰かの人生の一ページに刻む<br>ゲームとAIを探求するエンジニア</p>
@@ -174,6 +173,7 @@
       </div>
     </div>
   </div>
+  <button class="hero-background-toggle" type="button" hidden>背景動画を再生</button>
 </section>
 <section class="feature-project-section animate-on-scroll fade-in-up delay-2" id="feature">
   <h2 class="TitleText">Featured Projects</h2>
