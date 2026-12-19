@@ -5,12 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>One Team. Portfolio | BlockWorld</title>
 			<link rel="icon" href="../favicon_P.ico">
-  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
-  <link rel="stylesheet" href="../../css/defaultstyle.css">
+  <script src="../portfolio-layout.js" defer></script>
+	<link rel="stylesheet" href="../../css/defaultstyle.css">
   <link rel="stylesheet" href="../../css/styles.css">
 	<link rel="stylesheet" href="../../css/portfolio.css">
-  <link rel="stylesheet" href="../works.css">
+  <link rel="stylesheet" href="../work-detail.css">
 <script src="../../OneTeam_dot/analytics-consent.js" defer></script>
   <link rel="canonical" href="https://hatomaru.github.io/portfolio/contents/BlockWorld_PC.html">
   <meta name="description" content="PC向けパズルゲーム「BlockWorld」">
@@ -63,7 +62,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "作品一覧",
-      "item": "https://hatomaru.github.io/portfolio/works-noscript.html"
+      "item": "https://hatomaru.github.io/portfolio/#app"
     },
     {
       "@type": "ListItem",
@@ -76,118 +75,80 @@
 </script>
 </head>
 
-<body>
-
-    <!-- ナビゲーションバー -->
-     <script>
-      $(function() {
-        $.get('/navbar_O.html', function(data){
-          $('body').append(data);
-        });
-      });
-    </script>
-
-
-  <section id="hero" style="margin-bottom: 0px;">
-    <section class="slideshow-section">
-      <div class="slideshow-container">
-        <div class="mySlides fade">
-          <img src="../src/app/BlockWorld_PC/BlockWorld_1.jpg" alt="BlockWorld PC版の紹介画像 1" width="3840" height="2160" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/BlockWorld_PC/BlockWorld_2.jpg" alt="BlockWorld PC版の紹介画像 2" width="3840" height="2160" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/BlockWorld_PC/BlockWorld_3.jpg" alt="BlockWorld PC版の紹介画像 3" width="3840" height="2160" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/BlockWorld_PC/BlockWorld_4.jpg" alt="BlockWorld PC版の紹介画像 4" width="3840" height="2160" decoding="async">
-        </div>
-        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+<body class="work-detail">
+  <main>
+    <div class="work-intro">
+      <nav class="work-return" aria-label="パンくずリスト">
+        <a href="../">Portfolio</a>
+        <a href="../#app">作品一覧</a>
+        <span aria-current="page">BlockWorld PC版</span>
+      </nav>
+      <div class="work-hero">
+        <header class="work-heading">
+          <p class="work-meta"><span class="work-number">WORK</span> 2022年 <span>個人制作</span></p>
+          <h1 class="project-title wide">BlockWorld PC版</h1>
+          <p class="work-lead">PCで遊ぶ本格大画面パズル＆脳トレ</p>
+          <ul class="work-tags"><li>脳トレ</li></ul>
+        </header>
+        <section class="work-media" aria-label="紹介画像と動画">
+          <div class="work-slides">
+          <a href="../src/app/BlockWorld_PC/BlockWorld_1.jpg" aria-label="画像1を拡大"><img src="../src/app/BlockWorld_PC/BlockWorld_1.jpg" alt="BlockWorld PC版の紹介画像 1" width="3840" height="2160" decoding="async"></a>
+          <a href="../src/app/BlockWorld_PC/BlockWorld_2.jpg" aria-label="画像2を拡大"><img src="../src/app/BlockWorld_PC/BlockWorld_2.jpg" alt="BlockWorld PC版の紹介画像 2" width="3840" height="2160" decoding="async" loading="lazy"></a>
+          <a href="../src/app/BlockWorld_PC/BlockWorld_3.jpg" aria-label="画像3を拡大"><img src="../src/app/BlockWorld_PC/BlockWorld_3.jpg" alt="BlockWorld PC版の紹介画像 3" width="3840" height="2160" decoding="async" loading="lazy"></a>
+          <a href="../src/app/BlockWorld_PC/BlockWorld_4.jpg" aria-label="画像4を拡大"><img src="../src/app/BlockWorld_PC/BlockWorld_4.jpg" alt="BlockWorld PC版の紹介画像 4" width="3840" height="2160" decoding="async" loading="lazy"></a>
+          </div>
+        </section>
       </div>
-      <div style="text-align:center">
-        <span class="dot" onclick="currentSlide(1)"></span>
-        <span class="dot" onclick="currentSlide(2)"></span>
-        <span class="dot" onclick="currentSlide(3)"></span>
-        <span class="dot" onclick="currentSlide(4)"></span>
-      </div>
-    </section>
-  </section>
-
-  <div class="project-header animate-on-scroll fade-in-up">
-    <div class="appeal-text" style="--appeal-color-1: #3b82f6; --appeal-color-2: #8b5cf6 80%;">PCで遊ぶ本格大画面パズル＆脳トレ</div>
-    <h1 class="project-title">BlockWorld</h1>
-    <div class="project-meta">
-      <span class="year"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 4px;">calendar_today</span>2022年</span>
     </div>
-    <div class="Content_Genre" style="gap: 8px;">
-<span class="app-genre" style="background-color: #FF2D5F;">脳トレ</span>
-      <span class="app-genre" style="background-color: #FFF;color: orange;border: 2px solid orange; font-weight: bold;">
-        <span class="material-symbols-outlined" style="padding-right: 5px; font-size: 18px">trophy</span>Unityユースクリエイターカップ 2022 シルバーアワード
-      </span>
-    </div>
-  </div>
 
-  <div class="tech-blog-content">
-    
-    <!-- 概要 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">description</span> 概要</h2>
+    <div class="tech-blog-content">
+      <section class="tech-section">
+      <h2>概要</h2>
       <p>制限時間以内にブロックの中の数字が0になるようにパネルをタップして、<br>敵に攻撃し、全6体の敵を全て倒すゲームです。</p>
       <p><strong>様々な色が輝く世界 BlockWorldを冒険しよう</strong><br>BlockWorldのカラフルな想いや夢があふれる世界を2Dで表現しました</p>
     </section>
 
-    <!-- 使用した技術 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">build</span> 使用した技術</h2>
+      <section class="tech-section">
+      <h2>使用した技術</h2>
       <div class="tech-list">
-<div class="tech-item"><div class="tech-desc">本プロジェクトに使用した技術はありません。</div></div>
-      </div>
-    </section>
-
-    <!-- なぜ作ったか -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">psychology_alt</span> なぜ作ったか（Why）</h2>
-      <p>前作での演出面の学びを活かして連鎖を用いたパズルゲームを作りたかったから</p>
-    </section>
-
-    <!-- どう解決したか -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">lightbulb</span> どう解決したか</h2>
-      <p><strong>「初心者が大量連鎖の爽快感を体験するのが難しい」</strong>課題を、ブロックの種類に特殊な星ブロックを加え、<br>連鎖に巻き込むとランダムに消えるようにして大量連鎖の爽快感を楽しめるようにしました。</p>
-    </section>
-
-    <!-- 学び -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">school</span> 学び</h2>
-      <p>連鎖時の派手な演出を加えることで楽しさを体験させられることや<br>舞台で自分の作ったものを発信し、様々な人々から意見をいただき考える幅を広げる一歩になりました。</p>
-    </section>
-
-    <!-- 実績 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">emoji_events</span> 実績</h2>
-      <div class="tech-list" style="gap: 12px;">
-        <div
-          style="display: flex; align-items: center; gap: 12px; padding: 12px; background: #f5f4f3bd; border-radius: 8px; border: 1px solid #8D8179;">
-          <span class="material-symbols-outlined" style="color: #8D8179; font-size: 32px;">trophy</span>
-          <div><strong style="color: #8D8179; font-size: 1.05rem;">Unityユースクリエイターカップ 2022</strong><br><span
-              style="color: #666; font-size: 0.95rem;">シルバーアワード</span></div>
+        <div class="tech-item">
+          <svg class="tech-icon" aria-hidden="true"><use href="../work-icons.svg#blocks"></use></svg>
+          <div class="tech-info">
+            <div class="tech-name">星ブロックによる連鎖処理</div>
+            <div class="tech-desc">星ブロックが連鎖に巻き込まれると、ランダムにブロックが消えて連鎖が広がります。</div>
+          </div>
         </div>
       </div>
     </section>
-  </div>
 
-  <script>
-      $(function() {
-        $.get('/footer_O.html', function(data){
-          $('body').append(data);
-        });
-      });
-    </script>
-  <script src="../../js/scripts.js"></script>
+      <section class="tech-section">
+      <h2>なぜ作ったか</h2>
+      <p>前作での演出面の学びを活かして連鎖を用いたパズルゲームを作りたかったから</p>
+    </section>
+
+      <section class="tech-section">
+      <h2>どう解決したか</h2>
+      <p><strong>「初心者が大量連鎖の爽快感を体験するのが難しい」</strong>課題を、ブロックの種類に特殊な星ブロックを加え、<br>連鎖に巻き込むとランダムに消えるようにして大量連鎖の爽快感を楽しめるようにしました。</p>
+    </section>
+
+      <section class="tech-section">
+      <h2>学び</h2>
+      <p>連鎖時の派手な演出を加えることで楽しさを体験させられることや<br>舞台で自分の作ったものを発信し、様々な人々から意見をいただき考える幅を広げる一歩になりました。</p>
+    </section>
+
+      <section class="tech-section" id="awards">
+        <h2>実績</h2>
+        <ul class="award-list">
+          <li><span>Unityユースクリエイターカップ 2022</span> <strong>シルバーアワード</strong></li>
+        </ul>
+      </section>
+    </div>
+    <nav class="work-related" aria-label="他の作品">
+      <a class="work-back" href="../#app">作品一覧へ戻る</a>
+    </nav>
+  </main>
+  <script src="../work-catalog.js"></script>
+  <script src="../work-detail.js"></script>
   <script src="../../js/menu.js"></script>
-<nav aria-label="パンくずリスト" style="max-width:1100px;margin:24px auto;padding:0 20px;line-height:1.8"><a href="../">ポートフォリオ</a> / <a href="../works-noscript.html">作品一覧</a> / <span aria-current="page">BlockWorld PC版</span></nav>
 </body>
-
 </html>

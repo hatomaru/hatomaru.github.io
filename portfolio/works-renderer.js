@@ -1,8 +1,3 @@
-// works-renderer.js
-let worksData = [];
-const itemsPerPage = 6;
-let currentPage = 1;
-
 let presentationsData = [];
 const presentationItemsPerPage = 3;
 let currentPresentationPage = 1;
@@ -237,120 +232,6 @@ function initFeatureScroller(originalCount) {
     });
 }
 
-function renderWorks() {
-    const container = document.getElementById("app-grid-container");
-    if (!container) return;
-    
-    // pagination
-    const startIdx = (currentPage - 1) * itemsPerPage;
-    const endIdx = startIdx + itemsPerPage;
-    const itms = worksData.slice(startIdx, endIdx);
-    
-    // 作品データがない場合のデバッグまたはガード
-    if (itms.length === 0 && worksData.length > 0) {
-        currentPage = 1;
-        renderWorks();
-        return;
-    }
-
-    container.innerHTML = "";
-
-    let html = "";
-    itms.forEach(work => {
-        let tagsHtml = "";
-        if (work.tags) {
-            work.tags.forEach(tag => {
-                let styleStr = 'background-color:' + (tag.bg || 'transparent') + ';color:' + (tag.fg || 'white') + ';';
-                if (tag.border) styleStr += `border:${tag.border};font-weight:bold;`;
-                
-                let iconHtml = tag.icon ? `<span class="material-symbols-outlined" style="padding-right: 5px">${tag.icon}</span>` : "";
-                tagsHtml += `<li><span class="app-genre" style="${styleStr}">${iconHtml}${tag.text}</span></li>\n`;
-            });
-        }
-        
-        // Ensure some properties have fallbacks
-        let position = work.imagePos ? work.imagePos : "50% 50%";
-        let authorTypeStr = work.authorType ? `<div class="glass-icon"><span class="material-symbols-outlined">${work.authorIcon}</span>${work.authorType}</div>` : '';
-        let appealStr = work.appeal ? `<div class="app-appeal">${work.appeal}</div>` : '';
-        let yearStr = work.year ? `<p class="Year">${work.year}</p>` : '';
-        
-        let imageSrc = work.image || "src/default_thumbnail.svg";
-        html += `
-        <div class="app-card animate-on-scroll fade-in-up delay-1">
-          <a href="${work.link}" style="color:black; text-decoration: none;">
-            ${authorTypeStr}
-            <div class="app-image-container">
-              <img src="${imageSrc}" alt="${imageAlt(work.title)}" loading="lazy" decoding="async" style="object-position: ${position};">
-            </div>
-            <div class="app-info">
-              <h3>${work.title}</h3>
-              ${appealStr}
-              <ul>
-                ${tagsHtml}
-              </ul>
-              <p>${work.desc}</p>
-              ${yearStr}
-            </div>
-          </a>
-        </div>`;
-    });
-    
-    container.innerHTML = html;
-    
-    renderPagination();
-    if(typeof window.initScrollAnimation === 'function') {
-        window.initScrollAnimation();
-    }
-}
-
-function renderPagination() {
-    const c = document.getElementById("pagination-controls");
-    if (!c) return;
-    
-    const totalPages = Math.ceil(worksData.length / itemsPerPage);
-    if (totalPages <= 1) {
-        c.innerHTML = "";
-        return;
-    }
-
-    let buttonsHtml = "";
-    
-    const prevDisabled = currentPage === 1 ? "disabled" : "";
-    buttonsHtml += `<button class="page-btn nav-btn ${prevDisabled}" onclick="changePage(${currentPage - 1})"><span class="material-symbols-outlined" style="font-size: 18px">chevron_left</span> Prev</button>`;
-    
-    for(let i = 1; i <= totalPages; i++) {
-        const active = i === currentPage ? "active" : "";
-        buttonsHtml += `<button class="page-btn ${active}" onclick="changePage(${i})">${i}</button>`;
-    }
-    
-    const nextDisabled = currentPage === totalPages ? "disabled" : "";
-    buttonsHtml += `<button class="page-btn nav-btn ${nextDisabled}" onclick="changePage(${currentPage + 1})">Next <span class="material-symbols-outlined" style="font-size: 18px">chevron_right</span></button>`;
-    
-    c.innerHTML = buttonsHtml;
-}
-
-window.changePage = function(page) {
-    const totalPages = Math.ceil(worksData.length / itemsPerPage);
-    if(page < 1 || page > totalPages) return;
-    
-    currentPage = page;
-    renderWorks();
-    
-    // Smooth scroll back to top of the Works section with offset
-    const target = document.getElementById("app");
-    if (target) {
-        const offset = 140; // Offset enough to show the 'Works' title above it
-        const bodyRect = document.body.getBoundingClientRect().top;
-        const elementRect = target.getBoundingClientRect().top;
-        const elementPosition = elementRect - bodyRect;
-        const offsetPosition = elementPosition - offset;
-        window.scrollTo({
-             top: offsetPosition,
-             behavior: "smooth"
-        });
-    }
-}
-
 function renderPresentations() {
     const container = document.getElementById("presentation-list-container");
     if (!container) return;
@@ -467,12 +348,10 @@ window.changePresentationPage = function(page) {
 }
 
 // Fetch JSON on load
-fetch('works.json')
-  .then(res => res.json())
+WorkCatalog.data
   .then(data => {
       renderFeature(data.feature);
-      worksData = data.works;
-      renderWorks();
+      renderWorksGallery(data.works);
       
       let combinedPresentations = [];
       if (data.presentations) {

@@ -4,21 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>One Team. Portfolio | AIDrivenFramework</title>
-  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="../portfolio-layout.js" defer></script>
 	<link rel="icon" href="/portfolio/favicon_P.ico">
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
-  <link rel="stylesheet" href="../../css/defaultstyle.css">
+	<link rel="stylesheet" href="../../css/defaultstyle.css">
   <link rel="stylesheet" href="../../css/styles.css">
 	<link rel="stylesheet" href="../../css/portfolio.css">
-  <link rel="stylesheet" href="../works.css">
-  <style>
-    :root{
-      /* 作品ページごとに変更可能なドット色 */
-      --dot-color: #d1d5db;           /* 通常 */
-      --dot-color-active: #1b6769;    /* アクティブ */
-      --dot-color-hover: #1b6769;     /* ホバー */
-    }
-  </style>
+  <link rel="stylesheet" href="../work-detail.css">
 <script src="../../OneTeam_dot/analytics-consent.js" defer></script>
   <link rel="canonical" href="https://hatomaru.github.io/portfolio/contents/AIDrivenFramework.html">
   <meta name="description" content="UnityでローカルLLMを利用するためのOSSフレームワーク、AIDrivenFramework">
@@ -71,7 +62,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "作品一覧",
-      "item": "https://hatomaru.github.io/portfolio/works-noscript.html"
+      "item": "https://hatomaru.github.io/portfolio/#app"
     },
     {
       "@type": "ListItem",
@@ -84,88 +75,55 @@
 </script>
 </head>
 
-<body>
-
-    <!-- ナビゲーションバー -->
-     <script>
-      $(function() {
-        $.get('/navbar_O.html', function(data){
-          $('body').append(data);
-        });
-      });
-    </script>
-
-
-  <section id="hero" style="margin-bottom: 0px;">
-    <section class="slideshow-section">
-      <div class="slideshow-container">
-        <div class="mySlides fade">
-          <div class="video-wrapper">
-		      <iframe width="1000" height="500" src="https://www.youtube.com/embed/_Foj7tXq_Ss?si=GeK8_vF1qDGCcgso" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<body class="work-detail">
+  <main>
+    <div class="work-intro">
+      <nav class="work-return" aria-label="パンくずリスト">
+        <a href="../">Portfolio</a>
+        <a href="../#app">作品一覧</a>
+        <span aria-current="page">AIDrivenFramework</span>
+      </nav>
+      <div class="work-hero">
+        <header class="work-heading">
+          <p class="work-meta"><span class="work-number">WORK</span> 2026年 <span>個人制作</span></p>
+          <h1 class="project-title wide">AIDriven<wbr>Framework</h1>
+          <p class="work-lead">UnityでのAI導入を革新するOSS</p>
+          <ul class="work-tags"><li>ローカルLLM</li><li>ユーティリティ</li><li>Llama.cpp / Ollama</li><li>プロセス管理</li></ul>
+          <div class="work-actions">
+          <a class="work-action" href="https://github.com/hatomaru/AIDrivenFramework" target="_blank" rel="noopener noreferrer">GitHub で見る</a>
           </div>
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/AIDrivenFramework/system_flow.png" alt="AIDrivenFrameworkのシステム構成図" width="1280" height="720" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/AIDrivenFramework/Banner.png" alt="AIDrivenFrameworkの紹介バナー" width="4501" height="2243" decoding="async">
-        </div>
-        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </header>
+        <section class="work-media" aria-label="紹介画像と動画">
+          <div class="work-slides">
+          <a class="work-film" href="https://www.youtube.com/embed/_Foj7tXq_Ss?si=GeK8_vF1qDGCcgso" aria-label="紹介動画を再生">
+            <img src="../src/app/AIDrivenFramework/Banner.png" alt="AIDrivenFrameworkの紹介動画" decoding="async">
+          </a>
+          <a href="../src/app/AIDrivenFramework/system_flow.png" aria-label="画像2を拡大"><img src="../src/app/AIDrivenFramework/system_flow.png" alt="AIDrivenFrameworkのシステム構成図" width="1280" height="720" decoding="async" loading="lazy"></a>
+          <a href="../src/app/AIDrivenFramework/Banner.png" aria-label="画像3を拡大"><img src="../src/app/AIDrivenFramework/Banner.png" alt="AIDrivenFrameworkの紹介バナー" width="4501" height="2243" decoding="async" loading="lazy"></a>
+          </div>
+        </section>
       </div>
-      <div style="text-align:center">
-        <span class="dot" onclick="currentSlide(1)"></span>
-        <span class="dot" onclick="currentSlide(2)"></span>
-        <span class="dot" onclick="currentSlide(3)"></span>
-      </div>
-    </section>
-  </section>
-
-  <div class="project-header animate-on-scroll fade-in-up">
-    <div class="appeal-text" style="--appeal-color-1: #5635ce; --appeal-color-2: #40537c 80%;">UnityでのAI導入を革新するOSS</div>
-    <h1 class="project-title">AIDrivenFramework</h1>
-    <div class="project-meta">
-      <span class="year"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 4px;">calendar_today</span>2026年</span>
     </div>
-    <div class="Content_Genre" style="gap: 8px;">
-<span class="app-genre" style="background-color: #5b2eff;">ローカルLLM</span>
-      <span class="app-genre" style="background-color: #274b53;">ユーティリティ</span>
-      <span class="app-genre" style="background-color: #5635ce;">Llama.cpp / Ollama</span>
-      <span class="app-genre" style="background-color: #40537c;">プロセス管理</span>
-    </div>
-  </div>
 
-  <div class="tech-blog-content">
-
-    <div class="repo-button-wrap">
-      <a class="repo-button" style="--repo-button-hover-border: #a78bfa;" href="https://github.com/hatomaru/AIDrivenFramework" target="_blank" rel="noopener noreferrer" aria-label="AIDrivenFramework GitHub Repository">
-        <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span>
-        GitHub Repository
-      </a>
-    </div>
-    
-    <!-- 概要 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">description</span> 概要</h2>
+    <div class="tech-blog-content">
+      <section class="tech-section">
+      <h2>概要</h2>
       <p>AIDrivenFrameworkは、Unityで手軽にローカルLLMを動かし<br>ライセンスに配慮したセットアップをユーザー自身で行えるOSSフレームワークです。
 セットアップを行った後に、<br>短いコードでプロセスの生成、管理、破棄、AI回答生成までを行ってくれます。</p>
     </section>
 
-    <!-- 使用した技術 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">build</span> 使用した技術</h2>
+      <section class="tech-section">
+      <h2>使用した技術</h2>
       <div class="tech-list">
      <div class="tech-item">
-          <div class="tech-icon" style="background: #e11d48;"><span class="material-symbols-outlined">smart_toy</span>
-          </div>
+          <svg class="tech-icon" aria-hidden="true"><use href="../work-icons.svg#modules"></use></svg>
           <div class="tech-info">
             <div class="tech-name">柔軟に置き換え可能なExecutor設計</div>
             <div class="tech-desc">LLMの生成処理をExecutorとして抽象化し、使用するモデルや実行方式を柔軟に切り替えられる構造にしました。</div>
           </div>
         </div>
              <div class="tech-item">
-          <div class="tech-icon" style="background: #581de1;"><span class="material-symbols-outlined">Wand_Stars</span>
-          </div>
+          <svg class="tech-icon" aria-hidden="true"><use href="../work-icons.svg#wand"></use></svg>
           <div class="tech-info">
             <div class="tech-name">導入を簡単にするセットアップウィザード</div>
             <div class="tech-desc">ウィザード形式でLLMとモデルをダウンロード・設定できるようにし、ユーザーがローカルLLMを用いたゲームを簡単に遊べるようにしました。</div>
@@ -174,42 +132,33 @@
       </div>
     </section>
 
-    <!-- なぜ作ったか -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">psychology_alt</span> なぜ作ったか（Why）</h2>
+      <section class="tech-section">
+      <h2>なぜ作ったか</h2>
       <p>UnityでローカルLLMを用いたゲームを開発・リリースする際には、モデルのライセンスやプロセス制御、LLMとの連携など、実装の複雑さが大きな課題となっていました。
 <br>また、これらの課題により、開発者が気軽にLLMをゲームに組み込むことが難しく、またユーザーにとっても安全に利用できる環境を整えるハードルが高い状況でした。</p>
 <p>そこで、開発者が簡単に扱え、かつユーザーも安全に利用できるローカルLLM統合基盤を構築したいと考えたからです。</p>
     </section>
 
-    <!-- どう解決したか -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">lightbulb</span> どう解決したか</h2>
+      <section class="tech-section">
+      <h2>どう解決したか</h2>
       <p><strong>「ユーザーがモデルを準備するのに手間がかかる課題」</strong>は、アプリ内のウィザードで、VRAMの容量を読み込みユーザーに合ったモデルのダウンロード先を提案し、ダウンロードするとアプリ内で設定するようにして、利便性とライセンスに配慮した設計にしました。
       <br>また、<strong>「開発者が自社のLLMに最適化しにくい課題」</strong>は、プロセスの管理をFWで行い、生成部分の処理をExecuterで置き換えられるようにすることで柔軟に扱えるようにしました。</p>
       <p>従来は数日かかっていたLLM統合を、数時間で導入できることを目標に設計しました。</p>
     </section>
 
-    <!-- 学び -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">school</span> 学び</h2>
+      <section class="tech-section">
+      <h2>学び</h2>
       <p>抽象化設計（Executor）とプロセス管理を分離することで、拡張性と再利用性の高い構成を実現する重要性を学びました。
 <br>また、OSSでの配信活動や、コミュニティに積極的に発信する経験を通じて、発信力や構造を設計して伝える力を強化できました。</p>
 <p>現在は実際に使われる形にするため、ユースケースの拡充に取り組んでいます。</p>
     </section>
-
-  </div>
-
-  <script>
-      $(function() {
-        $.get('/footer_O.html', function(data){
-          $('body').append(data);
-        });
-      });
-    </script>
-  <script src="../../js/scripts.js"></script>
+    </div>
+    <nav class="work-related" aria-label="他の作品">
+      <a class="work-back" href="../#app">作品一覧へ戻る</a>
+    </nav>
+  </main>
+  <script src="../work-catalog.js"></script>
+  <script src="../work-detail.js"></script>
   <script src="../../js/menu.js"></script>
-<nav aria-label="パンくずリスト" style="max-width:1100px;margin:24px auto;padding:0 20px;line-height:1.8"><a href="../">ポートフォリオ</a> / <a href="../works-noscript.html">作品一覧</a> / <span aria-current="page">AIDrivenFramework</span></nav>
 </body>
-
 </html>

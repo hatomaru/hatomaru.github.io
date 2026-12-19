@@ -5,12 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>One Team. Portfolio | カルクオンライン</title>
 			<link rel="icon" href="../favicon_P.ico">
-  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
-  <link rel="stylesheet" href="../../css/defaultstyle.css">
+  <script src="../portfolio-layout.js" defer></script>
+	<link rel="stylesheet" href="../../css/defaultstyle.css">
   <link rel="stylesheet" href="../../css/styles.css">
 	<link rel="stylesheet" href="../../css/portfolio.css">
-  <link rel="stylesheet" href="../works.css">
+  <link rel="stylesheet" href="../work-detail.css">
 <script src="../../OneTeam_dot/analytics-consent.js" defer></script>
   <link rel="canonical" href="https://hatomaru.github.io/portfolio/contents/CalcOnline.html">
   <meta name="description" content="2択の計算問題で対戦するゲーム「カルクオンライン」">
@@ -63,7 +62,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "作品一覧",
-      "item": "https://hatomaru.github.io/portfolio/works-noscript.html"
+      "item": "https://hatomaru.github.io/portfolio/#app"
     },
     {
       "@type": "ListItem",
@@ -76,63 +75,35 @@
 </script>
 </head>
 
-<body>
-
-     <!-- ナビゲーションバー -->
-     <script>
-      $(function() {
-        $.get('/navbar_O.html', function(data){
-          $('body').append(data);
-        });
-      });
-    </script>
-
-
-  <section id="hero" style="margin-bottom: 0px;">
-    <section class="slideshow-section">
-      <div class="slideshow-container">
-        <div class="mySlides fade">
-          <img src="../src/app/CalcOnline/スクリーンショット_1.jpg" alt="カルクオンラインの紹介画像 1" width="1320" height="2868" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/CalcOnline/スクリーンショット_2.jpg" alt="カルクオンラインの紹介画像 2" width="1320" height="2868" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/CalcOnline/スクリーンショット_3.jpg" alt="カルクオンラインの紹介画像 3" width="1320" height="2868" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/CalcOnline/スクリーンショット_4.jpg" alt="カルクオンラインの紹介画像 4" width="1320" height="2868" decoding="async">
-        </div>
-        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+<body class="work-detail">
+  <main>
+    <div class="work-intro">
+      <nav class="work-return" aria-label="パンくずリスト">
+        <a href="../">Portfolio</a>
+        <a href="../#app">作品一覧</a>
+        <span aria-current="page">カルクオンライン</span>
+      </nav>
+      <div class="work-hero">
+        <header class="work-heading">
+          <p class="work-meta"><span class="work-number">WORK</span> 2025年 <span>個人制作</span></p>
+          <h1 class="project-title wide">カルクオンライン</h1>
+          <p class="work-lead">オンラインで遊べる直感脳トレ計算ゲーム</p>
+          <ul class="work-tags"><li>オンライン対戦</li><li>計算練習</li><li>リアルタイムコメント機能</li></ul>
+        </header>
+        <section class="work-media" aria-label="紹介画像と動画">
+          <div class="work-slides">
+          <a href="../src/app/CalcOnline/スクリーンショット_1.jpg" aria-label="画像1を拡大"><img src="../src/app/CalcOnline/スクリーンショット_1.jpg" alt="カルクオンラインの紹介画像 1" width="1320" height="2868" decoding="async"></a>
+          <a href="../src/app/CalcOnline/スクリーンショット_2.jpg" aria-label="画像2を拡大"><img src="../src/app/CalcOnline/スクリーンショット_2.jpg" alt="カルクオンラインの紹介画像 2" width="1320" height="2868" decoding="async" loading="lazy"></a>
+          <a href="../src/app/CalcOnline/スクリーンショット_3.jpg" aria-label="画像3を拡大"><img src="../src/app/CalcOnline/スクリーンショット_3.jpg" alt="カルクオンラインの紹介画像 3" width="1320" height="2868" decoding="async" loading="lazy"></a>
+          <a href="../src/app/CalcOnline/スクリーンショット_4.jpg" aria-label="画像4を拡大"><img src="../src/app/CalcOnline/スクリーンショット_4.jpg" alt="カルクオンラインの紹介画像 4" width="1320" height="2868" decoding="async" loading="lazy"></a>
+          </div>
+        </section>
       </div>
-      <div style="text-align:center">
-        <span class="dot" onclick="currentSlide(1)"></span>
-        <span class="dot" onclick="currentSlide(2)"></span>
-        <span class="dot" onclick="currentSlide(3)"></span>
-        <span class="dot" onclick="currentSlide(4)"></span>
-      </div>
-    </section>
-  </section>
-
-  <div class="project-header animate-on-scroll fade-in-up">
-    <div class="appeal-text" style="--appeal-color-1: #06b6d4; --appeal-color-2: #3b82f6 80%;">オンラインで遊べる直感脳トレ計算ゲーム</div>
-    <h1 class="project-title">カルクオンライン</h1>
-    <div class="project-meta">
-      <span class="year"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 4px;">calendar_today</span>2025年</span>
     </div>
-    <div class="Content_Genre" style="gap: 8px;">
-<span class="app-genre" style="background-color: #1A88AA;">オンライン対戦</span>
-      <span class="app-genre" style="background-color: #2FAA00;">計算練習</span>
-      <span class="app-genre" style="background-color: #2F5A82;">リアルタイムコメント機能</span>
-    </div>
-  </div>
 
-  <div class="tech-blog-content">
-    
-    <!-- 概要 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">description</span> 概要</h2>
+    <div class="tech-blog-content">
+      <section class="tech-section">
+      <h2>概要</h2>
       <p>2択の計算問題を解く事で脳の健康維持と家族の絆を深められるゲームです。<br>
 ボタンを大きく配置したり、アイコンを活用することで誰でも簡単に遊べるようにしました。<br>
 オンライン対戦では、早押しバトルで遠く離れた家族や友達と一緒に計算練習が出来たり、スタンプやコメントを送り合うことで、コミュニケーションを通じて絆を深めることができます。<br>
@@ -142,13 +113,11 @@
 脳のトレーニングとコミュニケーションの活性化を同時に実現するゲームを通じて、家族や友人、そして世代を超えたつながりを深めてみませんか？</p>
     </section>
 
-    <!-- 使用した技術 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">build</span> 使用した技術</h2>
+      <section class="tech-section">
+      <h2>使用した技術</h2>
       <div class="tech-list">
         <div class="tech-item">
-          <div class="tech-icon" style="background: #1d6be1;"><span class="material-symbols-outlined">Globe</span>
-          </div>
+          <svg class="tech-icon" aria-hidden="true"><use href="../work-icons.svg#globe"></use></svg>
           <div class="tech-info">
             <div class="tech-name">Photon PUN2</div>
             <div class="tech-desc">オンライン対戦機能を実装し、<br>コミュニケーションの手段としてルーム内でのチャット・スタンプ機能を実装</div>
@@ -157,38 +126,29 @@
       </div>
     </section>
 
-    <!-- なぜ作ったか -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">psychology_alt</span> なぜ作ったか（Why）</h2>
+      <section class="tech-section">
+      <h2>なぜ作ったか</h2>
       <p>介護施設や学校で気軽に楽しめる、計算ゲームを作りたいと思ったから。</p>
     </section>
 
-    <!-- どう解決したか -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">lightbulb</span> どう解決したか</h2>
+      <section class="tech-section">
+      <h2>どう解決したか</h2>
       <p>オンライン対戦において、「プレイヤー間で状態の同期がずれてしまう課題」に直面しました。
         <br>この課題に対して、ルームのホストを基準とした状態管理を行い、ゲームの進行や結果判定を一元化することで、同期ズレを防ぐ設計にしました。</p>
         <p>また、通信遅延による体験の低下を抑えるために、即時性が求められる処理と多少遅れても問題ない処理を分離し、安定した対戦体験を実現しました。</p>
     </section>
 
-    <!-- 学び -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">school</span> 学び</h2>
+      <section class="tech-section">
+      <h2>学び</h2>
       <p>部屋を立てたホストと参加者の区別や、同期がずれないような設計や実装を通じて、<br>簡易的なオンラインゲームを作るための基礎を身に着けました。</p>
     </section>
-
-  </div>
-
-  <script>
-      $(function() {
-        $.get('/footer_O.html', function(data){
-          $('body').append(data);
-        });
-      });
-    </script>
-  <script src="../../js/scripts.js"></script>
+    </div>
+    <nav class="work-related" aria-label="他の作品">
+      <a class="work-back" href="../#app">作品一覧へ戻る</a>
+    </nav>
+  </main>
+  <script src="../work-catalog.js"></script>
+  <script src="../work-detail.js"></script>
   <script src="../../js/menu.js"></script>
-<nav aria-label="パンくずリスト" style="max-width:1100px;margin:24px auto;padding:0 20px;line-height:1.8"><a href="../">ポートフォリオ</a> / <a href="../works-noscript.html">作品一覧</a> / <span aria-current="page">カルクオンライン</span></nav>
 </body>
-
 </html>

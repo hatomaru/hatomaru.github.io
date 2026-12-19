@@ -1,0 +1,99 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: var(--nav-bg);
+  backdrop-filter: saturate(140%) blur(12px);
+  -webkit-backdrop-filter: saturate(140%) blur(12px);
+  border-bottom: 1px solid var(--nav-border);
+  box-shadow: var(--nav-shadow);
+  z-index: 1000;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 6px 20px;
+}
+
+.navbar-logo img {
+  height: 40px;
+  width: auto;
+}
+
+.navbar-menu li a {
+  position: relative;
+  padding: 10px 8px;
+  font-weight: 600;
+}
+
+.navbar-menu li a::after {
+  content: "";
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 6px;
+  height: 2px;
+  background: currentColor;
+  opacity: 0;
+  transform: scaleX(0.6);
+  transform-origin: center;
+  transition: opacity .2s ease, transform .2s ease;
+}
+
+.navbar-menu li a:hover::after,
+.navbar-menu li a:focus::after {
+  opacity: .8;
+  transform: scaleX(1);
+}
+
+.my-apps-button {
+  border: 1px solid var(--nav-border);
+}
+
+@media (max-width: 1240px) {
+  .navbar-container {
+    padding: 6px 12px;
+  }
+
+  .navbar-menu {
+    left: 0;
+    right: 0;
+    margin: 0;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--nav-border);
+  }
+
+  .navbar-menu li a {
+    padding: 14px 16px;
+  }
+
+  .hamburger-menu {
+    border-radius: 10px;
+  }
+
+  .hamburger-menu.is-active {
+    background: rgba(0, 0, 0, 0.04);
+  }
+}
+
+/* Keep the fixed portfolio navigation clear of #app and the project headings. */
+@media (min-width: 1241px) {
+  .navbar .navbar-menu li { padding-block: 1px; }
+  .navbar .navbar-logo img { display: block; }
+}
+@media (max-width: 1240px) {
+  .navbar .navbar-container { padding-block: 0; }
+}
+body:has(#app:target) .navbar-menu a[href="/portfolio/"],
+.work-detail .navbar-menu a[href="/portfolio/"] { color: #333 !important; }
+body:has(#app:target) .navbar-menu a[href="/portfolio/#app"],
+.work-detail .navbar-menu a[href="/portfolio/#app"] {
+  text-decoration: underline;
+  text-decoration-color: var(--swatch, #dcba29);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 7px;
+}

@@ -4,21 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>One Team. Portfolio | Amevar</title>
-  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="../portfolio-layout.js" defer></script>
 	<link rel="icon" href="/portfolio/favicon_P.ico">
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
-  <link rel="stylesheet" href="../../css/defaultstyle.css">
+	<link rel="stylesheet" href="../../css/defaultstyle.css">
   <link rel="stylesheet" href="../../css/styles.css">
 	<link rel="stylesheet" href="../../css/portfolio.css">
-  <link rel="stylesheet" href="../works.css">
-  <style>
-    :root{
-      /* 作品ページごとに変更可能なドット色 */
-      --dot-color: #d1d5db;           /* 通常 */
-      --dot-color-active: #1b6769;    /* アクティブ */
-      --dot-color-hover: #1b6769;     /* ホバー */
-    }
-  </style>
+  <link rel="stylesheet" href="../work-detail.css">
 <script src="../../OneTeam_dot/analytics-consent.js" defer></script>
   <link rel="canonical" href="https://hatomaru.github.io/portfolio/contents/Amevar.html">
   <meta name="description" content="生物を観察・育成するシミュレーションゲーム「Amevar」">
@@ -71,7 +62,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "作品一覧",
-      "item": "https://hatomaru.github.io/portfolio/works-noscript.html"
+      "item": "https://hatomaru.github.io/portfolio/#app"
     },
     {
       "@type": "ListItem",
@@ -84,70 +75,38 @@
 </script>
 </head>
 
-<body>
-
-    <!-- ナビゲーションバー -->
-     <script>
-      $(function() {
-        $.get('/navbar_O.html', function(data){
-          $('body').append(data);
-        });
-      });
-    </script>
-
-
-  <section id="hero" style="margin-bottom: 0px;">
-    <section class="slideshow-section">
-      <div class="slideshow-container">
-        <div class="mySlides fade">
-          <div class="video-wrapper">
-		      <iframe width="1000" height="500" src="https://www.youtube.com/embed/P7nfzGIVu7Q?si=f-ZjRWeKLgy32XlQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<body class="work-detail">
+  <main>
+    <div class="work-intro">
+      <nav class="work-return" aria-label="パンくずリスト">
+        <a href="../">Portfolio</a>
+        <a href="../#app">作品一覧</a>
+        <span aria-current="page">Amevar</span>
+      </nav>
+      <div class="work-hero">
+        <header class="work-heading">
+          <p class="work-meta"><span class="work-number">WORK</span> 2025年 <span>個人制作</span></p>
+          <h1 class="project-title">Amevar</h1>
+          <p class="work-lead">生物の進化と淘汰を見守るシミュレーション</p>
+          <ul class="work-tags"><li>AI</li><li>育成シミュレーション</li><li>強化学習生物AI</li><li>生物モデル構築・実装</li><li>SQLiteを用いたデータベース</li></ul>
+        </header>
+        <section class="work-media" aria-label="紹介画像と動画">
+          <div class="work-slides">
+          <a class="work-film" href="https://www.youtube.com/embed/P7nfzGIVu7Q?si=f-ZjRWeKLgy32XlQ" aria-label="紹介動画を再生">
+            <img src="../src/app/AM/サムネイル_1.jpg" alt="Amevarの紹介動画" decoding="async">
+          </a>
+          <a href="../src/app/AM/サムネイル_1.jpg" aria-label="画像2を拡大"><img src="../src/app/AM/サムネイル_1.jpg" alt="Amevarの紹介画像 1" width="1920" height="1080" decoding="async" loading="lazy"></a>
+          <a href="../src/app/AM/サムネイル_2.jpg" aria-label="画像3を拡大"><img src="../src/app/AM/サムネイル_2.jpg" alt="Amevarの紹介画像 2" width="1920" height="1080" decoding="async" loading="lazy"></a>
+          <a href="../src/app/AM/サムネイル_3.jpg" aria-label="画像4を拡大"><img src="../src/app/AM/サムネイル_3.jpg" alt="Amevarの紹介画像 3" width="1920" height="1080" decoding="async" loading="lazy"></a>
+          <a href="../src/app/AM/サムネイル_4.jpg" aria-label="画像5を拡大"><img src="../src/app/AM/サムネイル_4.jpg" alt="Amevarの紹介画像 4" width="1920" height="1080" decoding="async" loading="lazy"></a>
           </div>
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/AM/サムネイル_1.jpg" alt="Amevarの紹介画像 1" width="1920" height="1080" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/AM/サムネイル_2.jpg" alt="Amevarの紹介画像 2" width="1920" height="1080" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/AM/サムネイル_3.jpg" alt="Amevarの紹介画像 3" width="1920" height="1080" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/AM/サムネイル_4.jpg" alt="Amevarの紹介画像 4" width="1920" height="1080" decoding="async">
-        </div>
-        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </section>
       </div>
-      <div style="text-align:center">
-        <span class="dot" onclick="currentSlide(1)"></span>
-        <span class="dot" onclick="currentSlide(2)"></span>
-        <span class="dot" onclick="currentSlide(3)"></span>
-        <span class="dot" onclick="currentSlide(4)"></span>
-      </div>
-    </section>
-  </section>
-
-  <div class="project-header animate-on-scroll fade-in-up">
-    <div class="appeal-text" style="--appeal-color-1: #10b981; --appeal-color-2: #3b82f6 80%;">生物の進化と淘汰を見守るシミュレーション</div>
-    <h1 class="project-title">Amevar</h1>
-    <div class="project-meta">
-      <span class="year"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 4px;">calendar_today</span>2025年</span>
     </div>
-    <div class="Content_Genre" style="gap: 8px;">
-<span class="app-genre" style="background-color: #FF2E86;">AI</span>
-      <span class="app-genre" style="background-color: #7e29e0;">育成シミュレーション</span>
-      <span class="app-genre" style="background-color: #FF2D5F;">強化学習生物AI</span>
-      <span class="app-genre" style="background-color: #BA3679;">生物モデル構築・実装</span>
-      <span class="app-genre" style="background-color: #40537c;">SQLiteを用いたデータベース</span>
-    </div>
-  </div>
 
-  <div class="tech-blog-content">
-    
-    <!-- 概要 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">description</span> 概要</h2>
+    <div class="tech-blog-content">
+      <section class="tech-section">
+      <h2>概要</h2>
       <p>あなたが見守るのは、<strong>自分で学び、進化する生物</strong>たち。
 <br>本作はAIの様な学習システムを備えた生物を、観察・育成しながら多様なバイオームを冒険する育成シミュレーションゲームです。
 <br>島を探索し、生物たちが自発的に行動を学び、他種族との戦いを経て淘汰と進化を繰り返します。
@@ -155,21 +114,18 @@
 <br>観察、育成、淘汰、進化――その全てが織りなすドラマを体験してください。</p>
     </section>
 
-    <!-- 使用した技術 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">build</span> 使用した技術</h2>
+      <section class="tech-section">
+      <h2>使用した技術</h2>
       <div class="tech-list">
 <div class="tech-item">
-          <div class="tech-icon" style="background: #e11d48;"><span class="material-symbols-outlined">smart_toy</span>
-          </div>
+          <svg class="tech-icon" aria-hidden="true"><use href="../work-icons.svg#brain"></use></svg>
           <div class="tech-info">
             <div class="tech-name">強化学習AI</div>
             <div class="tech-desc">どのような伸び方や行動をしたら、エサを取れるのかを学び、行動に反映させる強化学習AIを実装しました。</div>
           </div>
         </div>
         <div class="tech-item">
-          <div class="tech-icon" style="background: #e1751d;"><span class="material-symbols-outlined">Database</span>
-          </div>
+          <svg class="tech-icon" aria-hidden="true"><use href="../work-icons.svg#database"></use></svg>
           <div class="tech-info">
             <div class="tech-name">学習データのSQLite管理</div>
             <div class="tech-desc">学習データの増加によりJsonでは管理が複雑化し、処理遅延が発生する課題がありました。
@@ -177,8 +133,7 @@
           </div>
         </div>
         <div class="tech-item">
-          <div class="tech-icon" style="background: #43a416;"><span class="material-symbols-outlined">Memory</span>
-          </div>
+          <svg class="tech-icon" aria-hidden="true"><use href="../work-icons.svg#modules"></use></svg>
           <div class="tech-info">
             <div class="tech-name">モジュールごとに分割した生物機能</div>
             <div class="tech-desc">生物の見る、考える、行動する、伝えるなどの機能をモジュールごとに分割し、
@@ -188,23 +143,20 @@
       </div>
     </section>
 
-    <!-- なぜ作ったか -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">psychology_alt</span> なぜ作ったか（Why）</h2>
+      <section class="tech-section">
+      <h2>なぜ作ったか</h2>
       <p>以前、AIがプレイヤーのパズルの解き方を学び成長するゲームを制作した経験があった。
 <br>その経験から、個を育てるだけではなく、島の中で沢山のAIが考え行動し育つゲームを作り、AI同士が社会を作る姿を表現したかったから。</p>
     </section>
 
-    <!-- どう解決したか -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">lightbulb</span> どう解決したか</h2>
+      <section class="tech-section">
+      <h2>どう解決したか</h2>
       <p>沢山の生物を島で動かした際に<strong>「負荷が大きくなる」課題</strong>がありましたが、非同期処理や、キャッシュを行い情報の取得頻度を落としたり、プレイヤーから遠くに居る生物は処理を軽量化するなど最適化に取り組みました。</p>
       <p>また、AIが育つ過程を体験してもらうための工夫として、異なる生物同士が知識を活用しエサを取り合う戦いで、プレイヤーがAIの成長を実感できるようにしました。</p>
     </section>
 
-    <!-- 学び -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">school</span> 学び</h2>
+      <section class="tech-section">
+      <h2>学び</h2>
       <p>生物の持つ機能を、モジュールごとに分割しシステムに落とし込む設計力や、重い処理をリルタイムで行う場合の非同期処理やキャッシュを行い情報の取得頻度落とすなど処理負荷軽減の手法を学びました。
       <br>また、生物の淘汰と進化のテーマを体験として伝わる形にするために、万博や東京ゲームダンジョンなどでの展示でプレイヤーから意見をいただいたり、キャラクターが話しかけながら少しずつ理解できるゲーム性を実現しました。</p>
       <p>しかし、プレイヤーがゲームの目的が分からなくなってしまい、途中で止めてしまう課題がありました。</p>
@@ -212,18 +164,19 @@
         <br>遺伝的アルゴリズムを用いて進化した事が見た目や行動に反映させるように改善を続けていきたいです。</p>
     </section>
 
-  </div>
-
-  <script>
-      $(function() {
-        $.get('/footer_O.html', function(data){
-          $('body').append(data);
-        });
-      });
-    </script>
-  <script src="../../js/scripts.js"></script>
+      <section class="tech-section" id="awards">
+        <h2>実績</h2>
+        <ul class="award-list">
+          <li><span>デジタル学園祭アワード SxPARK</span> <strong>クリエイティビティ部門 ファイナリスト</strong></li>
+        </ul>
+      </section>
+    </div>
+    <nav class="work-related" aria-label="他の作品">
+      <a class="work-back" href="../#app">作品一覧へ戻る</a>
+    </nav>
+  </main>
+  <script src="../work-catalog.js"></script>
+  <script src="../work-detail.js"></script>
   <script src="../../js/menu.js"></script>
-<nav aria-label="パンくずリスト" style="max-width:1100px;margin:24px auto;padding:0 20px;line-height:1.8"><a href="../">ポートフォリオ</a> / <a href="../works-noscript.html">作品一覧</a> / <span aria-current="page">Amevar</span></nav>
 </body>
-
 </html>

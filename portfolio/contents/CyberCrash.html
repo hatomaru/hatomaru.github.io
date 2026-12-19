@@ -4,13 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>One Team. Portfolio | ナンバークラッシュゲーム CyberCrash</title>
-  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="../portfolio-layout.js" defer></script>
 	<link rel="icon" href="/portfolio/favicon_P.ico">
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
-  <link rel="stylesheet" href="../../css/defaultstyle.css">
+	<link rel="stylesheet" href="../../css/defaultstyle.css">
   <link rel="stylesheet" href="../../css/styles.css">
 	<link rel="stylesheet" href="../../css/portfolio.css">
-  <link rel="stylesheet" href="../works.css">
+  <link rel="stylesheet" href="../work-detail.css">
 <script src="../../OneTeam_dot/analytics-consent.js" defer></script>
   <link rel="canonical" href="https://hatomaru.github.io/portfolio/contents/CyberCrash.html">
   <meta name="description" content="制限時間内に数字を0にする「ナンバークラッシュゲーム CyberCrash」">
@@ -63,7 +62,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "作品一覧",
-      "item": "https://hatomaru.github.io/portfolio/works-noscript.html"
+      "item": "https://hatomaru.github.io/portfolio/#app"
     },
     {
       "@type": "ListItem",
@@ -76,82 +75,47 @@
 </script>
 </head>
 
-<body>
-
-    <!-- ナビゲーションバー -->
-     <script>
-      $(function() {
-        $.get('/navbar_O.html', function(data){
-          $('body').append(data);
-        });
-      });
-    </script>
-
-
-  <section id="hero" style="margin-bottom: 0px;">
-    <section class="slideshow-section">
-      <div class="slideshow-container">
-        <div class="mySlides fade">
-          <img src="../src/app/CC/CC.jpg" alt="CyberCrashの紹介画像 1" width="556" height="845" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/CC/CC_1.jpg" alt="CyberCrashの紹介画像 2" width="720" height="1078" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/CC/CC_2.jpg" alt="CyberCrashの紹介画像 3" width="720" height="1077" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/CC/CC_3.jpg" alt="CyberCrashの紹介画像 4" width="720" height="1066" decoding="async">
-        </div>
-        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+<body class="work-detail">
+  <main>
+    <div class="work-intro">
+      <nav class="work-return" aria-label="パンくずリスト">
+        <a href="../">Portfolio</a>
+        <a href="../#app">作品一覧</a>
+        <span aria-current="page">ナンバークラッシュゲーム CyberCrash</span>
+      </nav>
+      <div class="work-hero">
+        <header class="work-heading">
+          <p class="work-meta"><span class="work-number">WORK</span> 2024年 Unity1Week かわる投稿作品 <span>個人制作</span></p>
+          <h1 class="project-title"><span>ナンバークラッシュゲーム</span> CyberCrash</h1>
+          <p class="work-lead">サイバー空間での爽快ナンバークラッシュ</p>
+          <ul class="work-tags"><li>ミニゲーム</li><li>unityroomで公開中</li><li>光が流れるようなShaderGraph</li></ul>
+          <div class="work-actions">
+          <a class="work-action" href="https://unityroom.com/games/cybercrash" target="_blank" rel="noopener noreferrer">unityroomで遊ぶ</a>
+          </div>
+        </header>
+        <section class="work-media" aria-label="紹介画像と動画">
+          <div class="work-slides">
+          <a href="../src/app/CC/CC.jpg" aria-label="画像1を拡大"><img src="../src/app/CC/CC.jpg" alt="CyberCrashの紹介画像 1" width="556" height="845" decoding="async"></a>
+          <a href="../src/app/CC/CC_1.jpg" aria-label="画像2を拡大"><img src="../src/app/CC/CC_1.jpg" alt="CyberCrashの紹介画像 2" width="720" height="1078" decoding="async" loading="lazy"></a>
+          <a href="../src/app/CC/CC_2.jpg" aria-label="画像3を拡大"><img src="../src/app/CC/CC_2.jpg" alt="CyberCrashの紹介画像 3" width="720" height="1077" decoding="async" loading="lazy"></a>
+          <a href="../src/app/CC/CC_3.jpg" aria-label="画像4を拡大"><img src="../src/app/CC/CC_3.jpg" alt="CyberCrashの紹介画像 4" width="720" height="1066" decoding="async" loading="lazy"></a>
+          </div>
+        </section>
       </div>
-      <div style="text-align:center">
-        <span class="dot" onclick="currentSlide(1)"></span>
-        <span class="dot" onclick="currentSlide(2)"></span>
-        <span class="dot" onclick="currentSlide(3)"></span>
-        <span class="dot" onclick="currentSlide(4)"></span>
-      </div>
-    </section>
-  </section>
+    </div>
 
-  <div class="project-header animate-on-scroll fade-in-up">
-    <div class="appeal-text" style="--appeal-color-1: #0ea5e9; --appeal-color-2: #6366f1 80%;">サイバー空間での爽快ナンバークラッシュ</div>
-    <h1 class="project-title">ナンバークラッシュゲーム CyberCrash</h1>
-    <div class="project-meta">
-      <span class="year"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 4px;">calendar_today</span>2024年 Unity1Week かわる投稿作品</span>
-    </div>
-    <div class="Content_Genre" style="gap: 8px;">
-<span class="app-genre" style="background-color: #10134A;">ミニゲーム</span>
-      <span class="app-genre" style="background-color: #43A2D8;">unityroomで公開中</span>
-      <span class="app-genre" style="background-color: #10134A;">光が流れるようなShaderGraph</span>
-            <span class="app-genre" style="background-color: #FFF;color: orange;border: 2px solid orange; font-weight: bold;">
-        <span class="material-symbols-outlined" style="padding-right: 5px; font-size: 18px">trophy</span>PLiCy ゲームコンテスト2025 ファイナリスト賞</span>
-      </span>
-    </div>
-  </div>
-
-  <div class="tech-blog-content">
-            <div class="repo-button-wrap">
-      <a class="repo-button" style="--repo-button-hover-border: #8bbbfa;" href="https://unityroom.com/games/cybercrash" target="_blank" rel="noopener noreferrer" aria-label="AIDrivenFramework GitHub Repository">
-        <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span>
-        unityroomで遊ぶ
-      </a>
-    </div>
-    <!-- 概要 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">description</span> 概要</h2>
+    <div class="tech-blog-content">
+      <section class="tech-section">
+      <h2>概要</h2>
       <p>サイバーな空間で画面下のインターフェースを押してお題の数字をクリアしていくミニゲーム<br>音楽に乗りながら、制限時間以内にお題の数字を0にして数字を消していきます。</p>
        <p><strong>ピクセルフォントで演出する雰囲気</strong><br>ピクセルのようなフォントを使用することで、デジタルな世界で数字を消しているような雰囲気に</p>
     </section>
 
-    <!-- 使用した技術 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">build</span> 使用した技術</h2>
+      <section class="tech-section">
+      <h2>使用した技術</h2>
       <div class="tech-list">
         <div class="tech-item">
-          <div class="tech-icon" style="background: #821de1;"><span class="material-symbols-outlined">Flashlight_On</span>
-          </div>
+          <svg class="tech-icon" aria-hidden="true"><use href="../work-icons.svg#bolt"></use></svg>
           <div class="tech-info">
             <div class="tech-name">ShaderGraphを使った光が流れる演出</div>
             <div class="tech-desc">サイバーな雰囲気作りにこだわりました。<br>またゲームの状態によって光り方や速さを変える事でゲームの進行状況を分かりやすくしました。</div>
@@ -160,50 +124,35 @@
       </div>
     </section>
 
-    <!-- なぜ作ったか -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">psychology_alt</span> なぜ作ったか（Why）</h2>
+      <section class="tech-section">
+      <h2>なぜ作ったか</h2>
       <p>Unity1Weekで<strong>かわる</strong>から連想して、ゲームの進行状況に応じて空間の光や速さがかわるゲームを作りたいと思ったから。
     </section>
 
-    <!-- どう解決したか -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">lightbulb</span> どう解決したか</h2>
+      <section class="tech-section">
+      <h2>どう解決したか</h2>
       <p>ただ空間の光を変化させるだけではなく、<strong>「残り時間やゲーム状態に応じた伝わる演出」</strong>になるように<br>残り時間が短い際には点滅させたり、ライフが少なくなったらライト全体を暗くさせたりなどしました。</p>
     </section>
 
-    <!-- 学び -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">school</span> 学び</h2>
+      <section class="tech-section">
+      <h2>学び</h2>
       <p>プレイヤーが画面全体で盛り上がれる体験を実現することができました。また押せない数字は暗くし押すと警告が表示される、
         <br>レベルアップでアイテムを獲得できる要素など遊びやすさや手触りを心掛けました。</p>
     </section>
 
-    <!-- 実績 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">emoji_events</span> 実績</h2>
-      <div class="tech-list" style="gap: 12px;">
-        <div
-          style="display: flex; align-items: center; gap: 12px; padding: 12px; background: #fffcf0; border-radius: 8px; border: 1px solid #fdf0c0;">
-          <span class="material-symbols-outlined" style="color: #ed9126; font-size: 32px;">trophy</span>
-          <div><strong style="color: #b46b14; font-size: 1.05rem;">PLiCy ゲームコンテスト2025</strong><br><span
-              style="color: #666; font-size: 0.95rem;">ファイナリスト賞</span></div>
-        </div>
-      </div>
-    </section>
-
-  </div>
-
-  <script>
-      $(function() {
-        $.get('/footer_O.html', function(data){
-          $('body').append(data);
-        });
-      });
-    </script>
-  <script src="../../js/scripts.js"></script>
+      <section class="tech-section" id="awards">
+        <h2>実績</h2>
+        <ul class="award-list">
+          <li><span>PLiCy ゲームコンテスト2025</span> <strong>ファイナリスト賞</strong></li>
+        </ul>
+      </section>
+    </div>
+    <nav class="work-related" aria-label="他の作品">
+      <a class="work-back" href="../#app">作品一覧へ戻る</a>
+    </nav>
+  </main>
+  <script src="../work-catalog.js"></script>
+  <script src="../work-detail.js"></script>
   <script src="../../js/menu.js"></script>
-<nav aria-label="パンくずリスト" style="max-width:1100px;margin:24px auto;padding:0 20px;line-height:1.8"><a href="../">ポートフォリオ</a> / <a href="../works-noscript.html">作品一覧</a> / <span aria-current="page">CyberCrash</span></nav>
 </body>
-
 </html>
