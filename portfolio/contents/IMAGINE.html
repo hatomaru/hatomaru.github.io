@@ -4,21 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>One Team. Portfolio | IMAGINE</title>
-  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="../portfolio-layout.js" defer></script>
 	<link rel="icon" href="/portfolio/favicon_P.ico">
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
-  <link rel="stylesheet" href="../../css/defaultstyle.css">
+	<link rel="stylesheet" href="../../css/defaultstyle.css">
   <link rel="stylesheet" href="../../css/styles.css">
 	<link rel="stylesheet" href="../../css/portfolio.css">
-  <link rel="stylesheet" href="../works.css">
-  <style>
-    :root{
-      /* 作品ページごとに変更可能なドット色 */
-      --dot-color: #d1d5db;           /* 通常 */
-      --dot-color-active: #1b6769;    /* アクティブ */
-      --dot-color-hover: #1b6769;     /* ホバー */
-    }
-  </style>
+  <link rel="stylesheet" href="../work-detail.css">
 <script src="../../OneTeam_dot/analytics-consent.js" defer></script>
   <link rel="canonical" href="https://hatomaru.github.io/portfolio/contents/IMAGINE.html">
   <meta name="description" content="車窓の建物をAIで検出し、音声で案内するアプリ「IMAGINE」">
@@ -71,7 +62,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "作品一覧",
-      "item": "https://hatomaru.github.io/portfolio/works-noscript.html"
+      "item": "https://hatomaru.github.io/portfolio/#app"
     },
     {
       "@type": "ListItem",
@@ -84,95 +75,57 @@
 </script>
 </head>
 
-<body>
-
-    <!-- ナビゲーションバー -->
-     <script>
-      $(function() {
-        $.get('/navbar_O.html', function(data){
-          $('body').append(data);
-        });
-      });
-    </script>
-
-
-  <section id="hero" style="margin-bottom: 0px;">
-    <section class="slideshow-section">
-      <div class="slideshow-container">
-        <div class="mySlides fade">
-          <div class="video-wrapper">
-		      <iframe width="1000" height="500" src="https://www.youtube.com/embed/bBdtrVtPa2Y?si=8fWxFdyF_7aY9X8P" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<body class="work-detail">
+  <main>
+    <div class="work-intro">
+      <nav class="work-return" aria-label="パンくずリスト">
+        <a href="../">Portfolio</a>
+        <a href="../#app">作品一覧</a>
+        <span aria-current="page">IMAGINE</span>
+      </nav>
+      <div class="work-hero">
+        <header class="work-heading">
+          <p class="work-meta"><span class="work-number">WORK</span> 2026年 <span>チーム制作</span></p>
+          <h1 class="project-title">IMAGINE</h1>
+          <p class="work-lead">車窓から世界と対話するAIコンシェルジュ体験</p>
+          <ul class="work-tags"><li>AIコンシェルジュ</li><li>顔認識</li><li>Flutter</li></ul>
+          <div class="work-actions">
+          <a class="work-action" href="https://github.com/GDGoC-Japan-Hackathon/imagine" target="_blank" rel="noopener noreferrer">GitHub で見る</a>
           </div>
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/IMAGINE/サムネイル_2.jpg" alt="IMAGINEの紹介画像 1" width="1913" height="749" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/IMAGINE/サムネイル_3.jpg" alt="IMAGINEの紹介画像 2" width="1907" height="750" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/IMAGINE/サムネイル_4.jpg" alt="IMAGINEの紹介画像 3" width="1907" height="752" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/IMAGINE/サムネイル_5.jpg" alt="IMAGINEの紹介画像 4" width="1912" height="754" decoding="async">
-        </div>
-        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </header>
+        <section class="work-media" aria-label="紹介画像と動画">
+          <div class="work-slides">
+          <a class="work-film" href="https://www.youtube.com/embed/bBdtrVtPa2Y?si=8fWxFdyF_7aY9X8P" aria-label="紹介動画を再生">
+            <img src="../src/app/IMAGINE/サムネイル_1.jpg" alt="IMAGINEの紹介動画" decoding="async">
+          </a>
+          <a href="../src/app/IMAGINE/サムネイル_2.jpg" aria-label="画像2を拡大"><img src="../src/app/IMAGINE/サムネイル_2.jpg" alt="IMAGINEの紹介画像 1" width="1913" height="749" decoding="async" loading="lazy"></a>
+          <a href="../src/app/IMAGINE/サムネイル_3.jpg" aria-label="画像3を拡大"><img src="../src/app/IMAGINE/サムネイル_3.jpg" alt="IMAGINEの紹介画像 2" width="1907" height="750" decoding="async" loading="lazy"></a>
+          <a href="../src/app/IMAGINE/サムネイル_4.jpg" aria-label="画像4を拡大"><img src="../src/app/IMAGINE/サムネイル_4.jpg" alt="IMAGINEの紹介画像 3" width="1907" height="752" decoding="async" loading="lazy"></a>
+          <a href="../src/app/IMAGINE/サムネイル_5.jpg" aria-label="画像5を拡大"><img src="../src/app/IMAGINE/サムネイル_5.jpg" alt="IMAGINEの紹介画像 4" width="1912" height="754" decoding="async" loading="lazy"></a>
+          </div>
+        </section>
       </div>
-      <div style="text-align:center">
-        <span class="dot" onclick="currentSlide(1)"></span>
-        <span class="dot" onclick="currentSlide(2)"></span>
-        <span class="dot" onclick="currentSlide(3)"></span>
-        <span class="dot" onclick="currentSlide(4)"></span>
-        <span class="dot" onclick="currentSlide(5)"></span>
-      </div>
-    </section>
-  </section>
-
-  <div class="project-header animate-on-scroll fade-in-up">
-    <div class="appeal-text" style="--appeal-color-1: #f59e0b; --appeal-color-2: #ef4444 80%;">車窓から世界と対話するAIコンシェルジュ体験</div>
-    <h1 class="project-title">IMAGINE</h1>
-    <div class="project-meta">
-      <span class="year"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 4px;">calendar_today</span>2026年</span>
-    </div>
-    <div class="Content_Genre" style="gap: 8px;">
-              <span class="app-genre" style="background-color: #d43464;">AIコンシェルジュ</span>
-<span class="app-genre" style="background-color: #2e70ff;">顔認識</span>
-            <span class="app-genre" style="background-color: #5635ce;">Flutter</span>
-    </div>
-  </div>
-
-  <div class="tech-blog-content">
-    
-    <div class="repo-button-wrap">
-      <a class="repo-button" style="--repo-button-hover-border: #a78bfa;" href="https://github.com/GDGoC-Japan-Hackathon/imagine" target="_blank" rel="noopener noreferrer" aria-label="AIDrivenFramework GitHub Repository">
-        <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span>
-        GitHub Repository
-      </a>
     </div>
 
-    <!-- 概要 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">description</span> 概要</h2>
+    <div class="tech-blog-content">
+      <section class="tech-section">
+      <h2>概要</h2>
       <p>IMAGINEは、自動運転車内のエンタメにおける「未来の空白」を埋めるアプリです。車窓から注視した建物をAIが検出し、音声でツアーガイドとして情報を届けることを目的としています。
         <br>これまで衝突回避などの安全のために用いられてきた自動運転の画像認識技術を、乗員の移動体験向上のために活用します。</p>
     </section>
 
-    <!-- チーム編成 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">groups</span> チーム編成</h2>
+      <section class="tech-section">
+      <h2>チーム編成</h2>
       <div class="tech-list">
         <div class="tech-item">
-          <div class="tech-icon" style="background: #0b97f5;"><span class="material-symbols-outlined">person</span>
-          </div>
+          <svg class="tech-icon" aria-hidden="true"><use href="../work-icons.svg#person"></use></svg>
           <div class="tech-info">
             <div class="tech-name">私</div>
             <div class="tech-desc">フロントエンド・バックエンド実装、Geminiのプロンプト設計、リレーサーバ実装を担当。</div>
           </div>
         </div>
         <div class="tech-item">
-          <div class="tech-icon" style="background: #0b97f5;"><span class="material-symbols-outlined">person</span>
-          </div>
+          <svg class="tech-icon" aria-hidden="true"><use href="../work-icons.svg#person"></use></svg>
           <div class="tech-info">
             <div class="tech-name">コータ様</div>
             <div class="tech-desc">アイデア出し、AAOS関係、初期のアプリデザイン、フロントエンド部分を担当。</div>
@@ -181,13 +134,11 @@
       </div>
     </section>
 
-    <!-- 使用した技術 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">build</span> 使用した技術</h2>
+      <section class="tech-section">
+      <h2>使用した技術</h2>
       <div class="tech-list">
         <div class="tech-item">
-          <div class="tech-icon" style="background: #e11d48;"><span class="material-symbols-outlined">smart_toy</span>
-          </div>
+          <svg class="tech-icon" aria-hidden="true"><use href="../work-icons.svg#chat"></use></svg>
           <div class="tech-info">
             <div class="tech-name">Geminiと読み上げ機能を用いた解説システム</div>
             <div class="tech-desc">視線先の建物画像をGeminiに入力し、解説文と対象物の情報を取得する。
@@ -195,8 +146,7 @@
           </div>
         </div>
                 <div class="tech-item">
-          <div class="tech-icon" style="background: #e11d78;"><span class="material-symbols-outlined">Familiar_Face_And_Zone</span>
-          </div>
+          <svg class="tech-icon" aria-hidden="true"><use href="../work-icons.svg#face"></use></svg>
           <div class="tech-info">
             <div class="tech-name">MediaPipeでの顔認識</div>
             <div class="tech-desc">車載器などのモバイル端末で、処理負荷を軽減するためにMediaPipeと接続方法にMethodChannelを使いました。
@@ -205,54 +155,42 @@
           </div>
         </div>
                         <div class="tech-item">
-          <div class="tech-icon" style="background: #e11db0;"><span class="material-symbols-outlined">Electric_Car</span>
-          </div>
+          <svg class="tech-icon" aria-hidden="true"><use href="../work-icons.svg#car"></use></svg>
           <div class="tech-info">
             <div class="tech-name">未来の車（AAOS)　にカメラが無い制約を、スマホ＋リレーサーバで解決</div>
             <div class="tech-desc">AAOSには原則カメラが無いため、スマホからGoogle Cloud Computing Engine上に構築したリレーサーバに接続してカメラ映像や切り替えコマンドを送信できるようにしました。</div>
           </div>
         </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-
-    <!-- なぜ作ったか -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">psychology_alt</span> なぜ作ったか（Why）</h2>
+      <section class="tech-section">
+      <h2>なぜ作ったか</h2>
       <p>ハッカソンでチームメンバーが、自動運転の車には音楽を聴くしかエンターテイメントが無いと問題定義を話している様子を聞いて、
         <br>観光客の案内や、視覚障害者の補助として活用できると思ったから</p>
     </section>
 
-    <!-- どう解決したか -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">lightbulb</span> どう解決したか</h2>
+      <section class="tech-section">
+      <h2>どう解決したか</h2>
       <p><strong>「AAOSでカメラが認識しない課題」</strong>にぶつかった際は、USBカメラで接続できるようにするなど様々な方法を試しましたが、解決する事はできませんでした。
 <br>しかし、スマホをカメラにし、リレーサーバを経由してネットワークをつないで解決しました。</p>
 <p>また、<strong>「生成時間が1分以上かかるレイテンシの課題」</strong>もありました。
     <br>この課題はハッカソンでは気づくことが出来なかったので、今後生成中の時間にキャラクターが関連しそうな話題を話してくれたり、Gemini TTSを用いた高度な生成ではなく、端末内の読み上げ機能を用いるなど改善していきたいです。</p>    
 </section>
 
-    <!-- 学び -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">school</span> 学び</h2>
+      <section class="tech-section">
+      <h2>学び</h2>
       <p>ハッカソンを通じて、制約のある環境でも別の手段を組み合わせて解決する力を身につけました。
         <br>特に、AAOSでカメラが利用できない問題に対して、スマホとリレーサーバを組み合わせることで代替手段を構築できたのは大きな学びでした。</p>
         <p>また、生成AIのレイテンシが体験に与える影響を実感し、待ち時間をどのように体験として設計するかの重要性を学びました。</p>
     </section>
-
-  </div>
-
-  <script>
-      $(function() {
-        $.get('/footer_O.html', function(data){
-          $('body').append(data);
-        });
-      });
-    </script>
-  <script src="../../js/scripts.js"></script>
+    </div>
+    <nav class="work-related" aria-label="他の作品">
+      <a class="work-back" href="../#app">作品一覧へ戻る</a>
+    </nav>
+  </main>
+  <script src="../work-catalog.js"></script>
+  <script src="../work-detail.js"></script>
   <script src="../../js/menu.js"></script>
-<nav aria-label="パンくずリスト" style="max-width:1100px;margin:24px auto;padding:0 20px;line-height:1.8"><a href="../">ポートフォリオ</a> / <a href="../works-noscript.html">作品一覧</a> / <span aria-current="page">IMAGINE</span></nav>
 </body>
-
 </html>

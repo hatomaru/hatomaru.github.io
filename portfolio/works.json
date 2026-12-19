@@ -47,6 +47,9 @@
       "authorIcon": "groups",
       "authorType": "チーム制作",
       "image": "src/app/IMAGINE/サムネイル_1.jpg",
+      "color": "#E48A35",
+      "thumbnail": "src/swatches/IMAGINE.webp",
+      "swatchPosition": "45% 50%",
       "imagePos": "50% 50%",
       "title": "IMAGINE",
       "appeal": "車窓から世界と対話するAIコンシェルジュ体験",
@@ -81,6 +84,27 @@
       "authorIcon": "person",
       "authorType": "個人制作",
       "image": "src/app/BlockWorld_Ai/サムネイル_12.jpg",
+      "color": "#FF2771",
+      "awards": [
+        {
+          "event": "ゲームクリエイター甲子園 2023",
+          "name": "U-18総合大賞"
+        },
+        {
+          "event": "The 17th Unity Awards",
+          "name": "Best Student Project部門 準優秀賞"
+        },
+        {
+          "event": "技育博2024 Vol.2",
+          "name": "企業賞 (株式会社ディー・エヌ・エー様)"
+        },
+        {
+          "event": "Unityニュージェネレーションズフェス 2023",
+          "name": "寺本大輝様 審査員賞"
+        }
+      ],
+      "thumbnail": "src/swatches/BlockWorld_Ai.webp",
+      "swatchPosition": "38% 50%",
       "imagePos": "50% 50%",
       "title": "BlockWorld Ai",
       "appeal": "AIと共闘する新感覚パズルRPG",
@@ -98,23 +122,20 @@
           "border": "",
           "icon": "",
           "text": "パズル"
-        },
-        {
-          "bg": "#FFF",
-          "fg": "orange",
-          "border": "2px solid orange",
-          "icon": "trophy",
-          "text": "受賞作品"
         }
       ],
       "desc": "パズルを学ぶ不思議なAI ホシハビトくんと共に<br>ゲーム内でパズルの動かし方を学ばせて、強力なボスにプレイヤーと共に戦うパズルRPGゲームです。",
-      "year": "2023-26年"
+      "year": "2023–2026年"
     },
     {
       "link": "contents/AIDrivenFramework.html",
       "authorIcon": "person",
       "authorType": "個人制作",
       "image": "src/app/AIDrivenFramework/Banner.png",
+      "color": "#7950E8",
+      "thumbnail": "src/swatches/AIDrivenFramework.webp",
+      "swatchZoom": 1.33,
+      "swatchPosition": "0% 50%",
       "imagePos": "50% 50%",
       "title": "AIDrivenFramework",
       "appeal": "UnityでのAI導入を革新するOSSフレームワーク",
@@ -142,6 +163,9 @@
       "authorIcon": "person",
       "authorType": "個人制作",
       "image": "src/app/Lab/AfterNSeconds.jpg",
+      "color": "#FFC935",
+      "thumbnail": "src/swatches/AfterNSecondsWorld.webp",
+      "swatchPosition": "50% 50%",
       "imagePos": "50% 50%",
       "title": "N秒後の世界",
       "appeal": "時と共に移ろう世界を描くメディアアート",
@@ -169,6 +193,9 @@
       "authorIcon": "person",
       "authorType": "個人制作",
       "image": "src/app/Lab/NowCheck.png",
+      "color": "#26C4E5",
+      "thumbnail": "src/swatches/CheckNow.webp",
+      "swatchPosition": "50% 0%",
       "imagePos": "50% 50%",
       "title": "確認だけ",
       "appeal": "日々の不安を取り除くための記録アプリ",
@@ -196,6 +223,16 @@
       "authorIcon": "person",
       "authorType": "個人制作",
       "image": "src/app/AM/サムネイル_1.jpg",
+      "color": "#47AF86",
+      "awards": [
+        {
+          "event": "デジタル学園祭アワード SxPARK",
+          "name": "クリエイティビティ部門 ファイナリスト",
+          "finalist": true
+        }
+      ],
+      "thumbnail": "src/swatches/Amevar.webp",
+      "swatchPosition": "51% 50%",
       "imagePos": "50% 50%",
       "title": "Amevar",
       "appeal": "生物の進化と淘汰を見守るシミュレーション",
@@ -230,6 +267,9 @@
       "authorIcon": "person",
       "authorType": "個人制作",
       "image": "src/app/ILikeIt/サムネイル_1.jpg",
+      "color": "#EB6684",
+      "thumbnail": "src/swatches/ILikeIt.webp",
+      "swatchPosition": "50% 46%",
       "imagePos": "50% 50%",
       "title": "I Like It!",
       "appeal": "SNSを模した心温まるカジュアルゲーム",
@@ -264,6 +304,9 @@
       "authorIcon": "person",
       "authorType": "個人制作",
       "image": "src/app/CalcOnline/スクリーンショット_1.jpg",
+      "color": "#EF9333",
+      "thumbnail": "src/swatches/CalcOnline.webp",
+      "swatchPosition": "50% 31%",
       "imagePos": "50% 50%",
       "title": "カルクオンライン",
       "appeal": "オンラインで遊べる直感脳トレ計算ゲーム",
@@ -291,6 +334,9 @@
       "authorIcon": "person",
       "authorType": "個人制作",
       "image": "src/app/CHROMMJOURNEY/スクリーンショット_4.jpg",
+      "color": "#8DCB71",
+      "thumbnail": "src/swatches/CHROMJOURNEY.webp",
+      "swatchPosition": "48% 50%",
       "imagePos": "50% 50%",
       "title": "CHROMJOURNEY",
       "appeal": "エレメントを合体させる物語発見パズル",
@@ -311,6 +357,15 @@
       "authorIcon": "person",
       "authorType": "個人制作",
       "image": "src/app/A_01/サムネ.png",
+      "color": "#F25587",
+      "awards": [
+        {
+          "event": "Clusterゲーム革命前夜",
+          "name": "ユースクリエイター 奨励賞"
+        }
+      ],
+      "thumbnail": "src/swatches/CountDownGame.webp",
+      "swatchPosition": "40% 50%",
       "imagePos": "50% 50%",
       "title": "みんなでクラッシュ！<br>カウントダウンゲーム",
       "appeal": "お題の数字をゼロにする直感アクション",
@@ -321,13 +376,6 @@
           "border": "",
           "icon": "",
           "text": "ミニゲーム"
-        },
-        {
-          "bg": "#FFF",
-          "fg": "orange",
-          "border": "2px solid orange",
-          "icon": "trophy",
-          "text": "受賞作品"
         }
       ],
       "desc": "形に触れてお題の数字を0よりも少なくするゲームです。<br>違う形に触れ続けるとコンボ！獲得できるスコアがアップします。ひとりでもみんなとでも遊べます。",
@@ -338,6 +386,16 @@
       "authorIcon": "person",
       "authorType": "個人制作",
       "image": "src/app/CC/CC.jpg",
+      "color": "#886CFF",
+      "cardTitle": "CyberCrash",
+      "awards": [
+        {
+          "event": "PLiCy ゲームコンテスト2025",
+          "name": "ファイナリスト賞"
+        }
+      ],
+      "thumbnail": "src/swatches/CyberCrash.webp",
+      "swatchPosition": "50% 86%",
       "imagePos": "50% 50%",
       "title": "ナンバークラッシュゲーム CyberCrash",
       "appeal": "サイバー空間での爽快ナンバークラッシュ",
@@ -348,13 +406,6 @@
           "border": "",
           "icon": "",
           "text": "ミニゲーム"
-        },
-        {
-          "bg": "#FFF",
-          "fg": "orange",
-          "border": "2px solid orange",
-          "icon": "trophy",
-          "text": "受賞作品"
         },
         {
           "bg": "#43A2D8",
@@ -372,6 +423,16 @@
       "authorIcon": "person",
       "authorType": "個人制作",
       "image": "../src/app/SiM_ScreenShot.png",
+      "color": "#65BB43",
+      "awards": [
+        {
+          "event": "アプリ甲子園 2023",
+          "name": "ファイナリスト",
+          "finalist": true
+        }
+      ],
+      "thumbnail": "src/swatches/SimpleMath.webp",
+      "swatchPosition": "50% 25%",
       "imagePos": "50% 50%",
       "title": "SimpleMath",
       "appeal": "楽しく計算の練習ができる学習ゲーム",
@@ -382,13 +443,6 @@
           "border": "",
           "icon": "",
           "text": "計算練習"
-        },
-        {
-          "bg": "#FFF",
-          "fg": "orange",
-          "border": "2px solid orange",
-          "icon": "trophy",
-          "text": "アプリ甲子園 2023 入賞"
         }
       ],
       "desc": "二択から答えを選んでたし算・ひき算・かけ算・わり算の練習が出来る計算練習ゲームです。",
@@ -399,6 +453,15 @@
       "authorIcon": "person",
       "authorType": "個人制作",
       "image": "../src/app/BL_ScreenShoot.png",
+      "color": "#F4603D",
+      "awards": [
+        {
+          "event": "GooglePlay インディーゲームフェスティバル 2023",
+          "name": "学生部門賞"
+        }
+      ],
+      "thumbnail": "src/swatches/BlockWorld.webp",
+      "swatchPosition": "50% 60%",
       "imagePos": "50% 50%",
       "title": "BlockWorld",
       "appeal": "時間内にブロックの数字をゼロにする脳トレ",
@@ -409,13 +472,6 @@
           "border": "",
           "icon": "",
           "text": "脳トレ"
-        },
-        {
-          "bg": "#FFF",
-          "fg": "orange",
-          "border": "2px solid orange",
-          "icon": "trophy",
-          "text": "受賞作品"
         }
       ],
       "desc": "制限時間以内にブロックの中の数字が0になるようにパネルをタップして、敵に攻撃し、全6体の敵を全て倒すゲームです。",
@@ -426,8 +482,17 @@
       "authorIcon": "person",
       "authorType": "個人制作",
       "image": "src/app/BlockWorld_PC/BlockWorld_1.jpg",
+      "color": "#4687EC",
+      "awards": [
+        {
+          "event": "Unityユースクリエイターカップ 2022",
+          "name": "シルバーアワード"
+        }
+      ],
+      "thumbnail": "src/swatches/BlockWorld_PC.webp",
+      "swatchPosition": "86% 50%",
       "imagePos": "50% 50%",
-      "title": "BlockWorld",
+      "title": "BlockWorld PC版",
       "appeal": "PCで遊ぶ本格大画面パズル＆脳トレ！",
       "tags": [
         {
@@ -436,13 +501,6 @@
           "border": "",
           "icon": "",
           "text": "脳トレ"
-        },
-        {
-          "bg": "#FFF",
-          "fg": "orange",
-          "border": "2px solid orange",
-          "icon": "trophy",
-          "text": "受賞作品"
         }
       ],
       "desc": "制限時間以内にブロックの中の数字が0になるようにパネルをタップして、敵に攻撃し、全6体の敵を全て倒すゲームです。",
@@ -453,6 +511,15 @@
       "authorIcon": "person",
       "authorType": "個人制作",
       "image": "src/app/FB/ScreenShot_1.jpg",
+      "color": "#F5AE22",
+      "awards": [
+        {
+          "event": "Unityユースクリエイターカップ 2021",
+          "name": "ブロンズアワード"
+        }
+      ],
+      "thumbnail": "src/swatches/NoutoteFever.webp",
+      "swatchPosition": "50% 78%",
       "imagePos": "50% 50%",
       "title": "脳トレフィーバーブレイク",
       "appeal": "同じパネルを避けて戦う白熱連鎖パズル",
@@ -463,13 +530,6 @@
           "border": "",
           "icon": "",
           "text": "脳トレ"
-        },
-        {
-          "bg": "#FFF",
-          "fg": "orange",
-          "border": "2px solid orange",
-          "icon": "trophy",
-          "text": "受賞作品"
         }
       ],
       "desc": "制限時間以内にブロックの中の数字が0になるようにパネルをタップして、同じパネルを押さないように気を付けながら、全6体の敵を全て倒すゲームです。",

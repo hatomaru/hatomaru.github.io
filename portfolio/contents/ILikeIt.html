@@ -4,13 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>One Team. Portfolio | I Like It!</title>
-  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script src="../portfolio-layout.js" defer></script>
 	<link rel="icon" href="/portfolio/favicon_P.ico">
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
-  <link rel="stylesheet" href="../../css/defaultstyle.css">
+	<link rel="stylesheet" href="../../css/defaultstyle.css">
   <link rel="stylesheet" href="../../css/styles.css">
 	<link rel="stylesheet" href="../../css/portfolio.css">
-  <link rel="stylesheet" href="../works.css">
+  <link rel="stylesheet" href="../work-detail.css">
 <script src="../../OneTeam_dot/analytics-consent.js" defer></script>
   <link rel="canonical" href="https://hatomaru.github.io/portfolio/contents/ILikeIt.html">
   <meta name="description" content="AIが生成したSNS風の投稿に反応するゲーム「I Like It!」">
@@ -63,7 +62,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "作品一覧",
-      "item": "https://hatomaru.github.io/portfolio/works-noscript.html"
+      "item": "https://hatomaru.github.io/portfolio/#app"
     },
     {
       "@type": "ListItem",
@@ -76,68 +75,45 @@
 </script>
 </head>
 
-<body>
-
-    <!-- ナビゲーションバー -->
-     <script>
-      $(function() {
-        $.get('/navbar_O.html', function(data){
-          $('body').append(data);
-        });
-      });
-    </script>
-
-
-  <section id="hero" style="margin-bottom: 0px;">
-    <section class="slideshow-section">
-      <div class="slideshow-container">
-        <div class="mySlides fade">
-          <img src="../src/app/ILikeIt/サムネイル_1.jpg" alt="I Like It!の紹介画像 1" width="1080" height="1920" decoding="async">
-        </div>
-        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+<body class="work-detail">
+  <main>
+    <div class="work-intro">
+      <nav class="work-return" aria-label="パンくずリスト">
+        <a href="../">Portfolio</a>
+        <a href="../#app">作品一覧</a>
+        <span aria-current="page">I Like It!</span>
+      </nav>
+      <div class="work-hero">
+        <header class="work-heading">
+          <p class="work-meta"><span class="work-number">WORK</span> 2025年 Unity1Week あい投稿作品 <span>個人制作</span></p>
+          <h1 class="project-title">I Like It!</h1>
+          <p class="work-lead">SNSを模した心温まるカジュアルゲーム</p>
+          <ul class="work-tags"><li>AI</li><li>カジュアル</li><li>unityroomで公開中</li><li>Geminiと連携したリアルタイム生成</li></ul>
+          <div class="work-actions">
+          <a class="work-action" href="https://unityroom.com/games/ilike_it" target="_blank" rel="noopener noreferrer">unityroomで遊ぶ</a>
+          </div>
+        </header>
+        <section class="work-media" aria-label="紹介画像と動画">
+          <div class="work-slides">
+          <a href="../src/app/ILikeIt/サムネイル_1.jpg" aria-label="画像1を拡大"><img src="../src/app/ILikeIt/サムネイル_1.jpg" alt="I Like It!の紹介画像 1" width="1080" height="1920" decoding="async"></a>
+          </div>
+        </section>
       </div>
-      <div style="text-align:center">
-        <span class="dot" onclick="currentSlide(1)"></span>
-      </div>
-    </section>
-  </section>
+    </div>
 
-  <div class="project-header animate-on-scroll fade-in-up">
-    <div class="appeal-text" style="--appeal-color-1: #f472b6; --appeal-color-2: #fb7185 80%;">SNSを模した心温まるカジュアルゲーム</div>
-    <h1 class="project-title">I Like It!</h1>
-    <div class="project-meta">
-      <span class="year"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 4px;">calendar_today</span>2025年 Unity1Week あい投稿作品</span>
-    </div>
-    <div class="Content_Genre" style="gap: 8px;">
-<span class="app-genre" style="background-color: #FF2E86;">AI</span>
-      <span class="app-genre" style="background-color: #E08429;">カジュアル</span>
-      <span class="app-genre" style="background-color: #43A2D8;">unityroomで公開中</span>
-      <span class="app-genre" style="background-color: #FF2E86;">Geminiと連携したリアルタイム生成</span>
-    </div>
-  </div>
-  <div class="tech-blog-content">
-        <div class="repo-button-wrap">
-      <a class="repo-button" style="--repo-button-hover-border: #8bbbfa;" href="https://unityroom.com/games/ilike_it" target="_blank" rel="noopener noreferrer" aria-label="AIDrivenFramework GitHub Repository">
-        <span class="material-symbols-outlined" aria-hidden="true">open_in_new</span>
-        unityroomで遊ぶ
-      </a>
-    </div>
-    <!-- 概要 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">description</span> 概要</h2>
+    <div class="tech-blog-content">
+      <section class="tech-section">
+      <h2>概要</h2>
       <p>Geminiが生成したSNS風投稿を、60秒間でチェックしよう。
 <br>ポジティブな投稿にはライクし、飛ばしても問題はなし。
 <br>困っていそうな投稿にはそっと絆創膏を貼ってあげるゲーム</p>
     </section>
 
-    <!-- 使用した技術 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">build</span> 使用した技術</h2>
+      <section class="tech-section">
+      <h2>使用した技術</h2>
       <div class="tech-list">
 <div class="tech-item">
-          <div class="tech-icon" style="background: #e11d48;"><span class="material-symbols-outlined">smart_toy</span>
-          </div>
+          <svg class="tech-icon" aria-hidden="true"><use href="../work-icons.svg#chat"></use></svg>
           <div class="tech-info">
             <div class="tech-name">Geminiを用いたSNS風投稿生成</div>
             <div class="tech-desc">プロンプトに投稿のポジティブ度やネガティブ度を取り入れて、<br>ゲーム状態に応じて変化させることでユーモアある投稿が生成されるようにしました。</div>
@@ -146,38 +122,29 @@
       </div>
     </section>
 
-    <!-- なぜ作ったか -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">psychology_alt</span> なぜ作ったか（Why）</h2>
+      <section class="tech-section">
+      <h2>なぜ作ったか</h2>
       <p>Unity1Weekでのお題<strong>「あい」</strong>から、SNSとメンタルヘルスを連想した。
 <br>SNS風の投稿を仕分けし、助けが必要そうな投稿に絆創膏を貼る優しいゲームを作りたいと思ったから。</p>
     </section>
 
-    <!-- どう解決したか -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">lightbulb</span> どう解決したか</h2>
+      <section class="tech-section">
+      <h2>どう解決したか</h2>
       <p><strong>「いかにもAIが生成したような文章が出てしまう課題」</strong>にぶつかりました。
         <br>この課題には、性格や話し方を定義したAIペルソナをプロンプトに取り入れることで、実際のSNSで流れていそうな自然な文体にすることができました。</p>
     </section>
 
-    <!-- 学び -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">school</span> 学び</h2>
+      <section class="tech-section">
+      <h2>学び</h2>
       <p>クラウドの生成AIをUnityから呼び出し、WebGL上で遊べるようにした経験から、<br>WebAPIへの理解やゲームにAIを組み込むことについて学びました。</p>
     </section>
-
-  </div>
-
-  <script>
-      $(function() {
-        $.get('/footer_O.html', function(data){
-          $('body').append(data);
-        });
-      });
-    </script>
-  <script src="../../js/scripts.js"></script>
+    </div>
+    <nav class="work-related" aria-label="他の作品">
+      <a class="work-back" href="../#app">作品一覧へ戻る</a>
+    </nav>
+  </main>
+  <script src="../work-catalog.js"></script>
+  <script src="../work-detail.js"></script>
   <script src="../../js/menu.js"></script>
-<nav aria-label="パンくずリスト" style="max-width:1100px;margin:24px auto;padding:0 20px;line-height:1.8"><a href="../">ポートフォリオ</a> / <a href="../works-noscript.html">作品一覧</a> / <span aria-current="page">I Like It!</span></nav>
 </body>
-
 </html>

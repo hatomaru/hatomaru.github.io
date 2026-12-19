@@ -5,12 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>One Team. Portfolio | 脳トレフィーバーブレイク</title>
 			<link rel="icon" href="../favicon_P.ico">
-  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
-	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
-  <link rel="stylesheet" href="../../css/defaultstyle.css">
+  <script src="../portfolio-layout.js" defer></script>
+	<link rel="stylesheet" href="../../css/defaultstyle.css">
   <link rel="stylesheet" href="../../css/styles.css">
 	<link rel="stylesheet" href="../../css/portfolio.css">
-  <link rel="stylesheet" href="../works.css">
+  <link rel="stylesheet" href="../work-detail.css">
 <script src="../../OneTeam_dot/analytics-consent.js" defer></script>
   <link rel="canonical" href="https://hatomaru.github.io/portfolio/contents/NoutoteFever.html">
   <meta name="description" content="数字を0にして敵を倒すパズルゲーム「脳トレフィーバーブレイク」">
@@ -63,7 +62,7 @@
       "@type": "ListItem",
       "position": 2,
       "name": "作品一覧",
-      "item": "https://hatomaru.github.io/portfolio/works-noscript.html"
+      "item": "https://hatomaru.github.io/portfolio/#app"
     },
     {
       "@type": "ListItem",
@@ -76,117 +75,80 @@
 </script>
 </head>
 
-<body>
-
-    <!-- ナビゲーションバー -->
-     <script>
-      $(function() {
-        $.get('/navbar_O.html', function(data){
-          $('body').append(data);
-        });
-      });
-    </script>
-
-
-  <section id="hero" style="margin-bottom: 0px;">
-    <section class="slideshow-section">
-      <div class="slideshow-container">
-        <div class="mySlides fade">
-          <img src="../src/app/FB/ScreenShot_1.jpg" alt="脳トレフィーバーブレイクの紹介画像 1" width="1080" height="2280" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/FB/ScreenShot_2.png" alt="脳トレフィーバーブレイクの紹介画像 2" width="1080" height="2280" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/FB/ScreenShot_6.jpg" alt="脳トレフィーバーブレイクの紹介画像 3" width="1080" height="2280" decoding="async">
-        </div>
-        <div class="mySlides fade">
-          <img src="../src/app/FB/ScreenShot_9.png" alt="脳トレフィーバーブレイクの紹介画像 4" width="1080" height="2280" decoding="async">
-        </div>
-        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+<body class="work-detail">
+  <main>
+    <div class="work-intro">
+      <nav class="work-return" aria-label="パンくずリスト">
+        <a href="../">Portfolio</a>
+        <a href="../#app">作品一覧</a>
+        <span aria-current="page">脳トレフィーバーブレイク</span>
+      </nav>
+      <div class="work-hero">
+        <header class="work-heading">
+          <p class="work-meta"><span class="work-number">WORK</span> 2021年 <span>個人制作</span></p>
+          <h1 class="project-title compact">脳トレフィーバー<wbr>ブレイク</h1>
+          <p class="work-lead">同じパネルを避けて戦う白熱連鎖パズル</p>
+          <ul class="work-tags"><li>脳トレ</li></ul>
+        </header>
+        <section class="work-media" aria-label="紹介画像と動画">
+          <div class="work-slides">
+          <a href="../src/app/FB/ScreenShot_1.jpg" aria-label="画像1を拡大"><img src="../src/app/FB/ScreenShot_1.jpg" alt="脳トレフィーバーブレイクの紹介画像 1" width="1080" height="2280" decoding="async"></a>
+          <a href="../src/app/FB/ScreenShot_2.png" aria-label="画像2を拡大"><img src="../src/app/FB/ScreenShot_2.png" alt="脳トレフィーバーブレイクの紹介画像 2" width="1080" height="2280" decoding="async" loading="lazy"></a>
+          <a href="../src/app/FB/ScreenShot_6.jpg" aria-label="画像3を拡大"><img src="../src/app/FB/ScreenShot_6.jpg" alt="脳トレフィーバーブレイクの紹介画像 3" width="1080" height="2280" decoding="async" loading="lazy"></a>
+          <a href="../src/app/FB/ScreenShot_9.png" aria-label="画像4を拡大"><img src="../src/app/FB/ScreenShot_9.png" alt="脳トレフィーバーブレイクの紹介画像 4" width="1080" height="2280" decoding="async" loading="lazy"></a>
+          </div>
+        </section>
       </div>
-      <div style="text-align:center">
-        <span class="dot" onclick="currentSlide(1)"></span>
-        <span class="dot" onclick="currentSlide(2)"></span>
-        <span class="dot" onclick="currentSlide(3)"></span>
-        <span class="dot" onclick="currentSlide(4)"></span>
-      </div>
-    </section>
-  </section>
-
-  <div class="project-header animate-on-scroll fade-in-up">
-    <div class="appeal-text" style="--appeal-color-1: #eab308; --appeal-color-2: #f97316 80%;">同じパネルを避けて戦う白熱連鎖パズル</div>
-    <h1 class="project-title">脳トレフィーバーブレイク</h1>
-    <div class="project-meta">
-      <span class="year"><span class="material-symbols-outlined" style="vertical-align: middle; font-size: 18px; margin-right: 4px;">calendar_today</span>2021年</span>
     </div>
-    <div class="Content_Genre" style="gap: 8px;">
-<span class="app-genre" style="background-color: #FF2E86;">脳トレ</span>
 
-    </div>
-  </div>
-
-  <div class="tech-blog-content">
-    
-    <!-- 概要 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">description</span> 概要</h2>
+    <div class="tech-blog-content">
+      <section class="tech-section">
+      <h2>概要</h2>
       <p>制限時間以内にブロックの中の数字が0になるようにパネルをタップして、
 同じパネルを押さないように気を付けながら、全6体の敵を全て倒すゲームです。</p>
     </section>
 
-    <!-- 使用した技術 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">build</span> 使用した技術</h2>
+      <section class="tech-section">
+      <h2>使用した技術</h2>
       <div class="tech-list">
-<div class="tech-item"><div class="tech-desc">本プロジェクトに使用した技術はありません。</div></div>
-      </div>
-    </section>
-
-    <!-- なぜ作ったか -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">psychology_alt</span> なぜ作ったか（Why）</h2>
-      <p>友人からの紹介で<strong>フラッシュ暗算</strong>に興味を持ち<br>素早く正確に数字を組み合わせて問題を解くゲームを作りたかったからです。</p>
-    </section>
-
-    <!-- どう解決したか -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">lightbulb</span> どう解決したか</h2>
-      <p>「同じ数字を連続で押してはいけない」など複雑なゲームルールを分かりやすくに伝える課題を、<br>ルールに沿っていない場合に画面上部からガイドを出すことで分かりやすさを向上させました。</p>
-    </section>
-
-    <!-- 学び -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">school</span> 学び</h2>
-      <p>スマホで手軽に遊べるカジュアルゲーム制作を通じて、友人に遊んでもらう喜びを感じました。<br>また、ゲームルールは簡潔で分かりやすくすることの大切さや演出を通じた気持ちよい体験を初心を学びました。</p>
-    </section>
-
-    <!-- 実績 -->
-    <section class="tech-section animate-on-scroll fade-in-up delay-1">
-      <h2><span class="material-symbols-outlined">emoji_events</span> 実績</h2>
-      <div class="tech-list" style="gap: 12px;">
-        <div
-          style="display: flex; align-items: center; gap: 12px; padding: 12px; background: #fff0fa; border-radius: 8px; border: 1px solid #d8b8c4;">
-          <span class="material-symbols-outlined" style="color: #966b7a; font-size: 32px;">trophy</span>
-          <div><strong style="color: #966b7a; font-size: 1.05rem;">Unityユースクリエイターカップ 2021</strong><br><span
-              style="color: #666; font-size: 0.95rem;">ブロンズアワード</span></div>
+        <div class="tech-item">
+          <svg class="tech-icon" aria-hidden="true"><use href="../work-icons.svg#guide"></use></svg>
+          <div class="tech-info">
+            <div class="tech-name">操作ルールに応じたガイド表示</div>
+            <div class="tech-desc">同じ数字を続けて押したときなど、ルールに合わない操作を検出して画面上部にガイドを表示します。</div>
+          </div>
         </div>
       </div>
     </section>
 
-  </div>
+      <section class="tech-section">
+      <h2>なぜ作ったか</h2>
+      <p>友人からの紹介で<strong>フラッシュ暗算</strong>に興味を持ち<br>素早く正確に数字を組み合わせて問題を解くゲームを作りたかったからです。</p>
+    </section>
 
-  <script>
-      $(function() {
-        $.get('/footer_O.html', function(data){
-          $('body').append(data);
-        });
-      });
-    </script>
-  <script src="../../js/scripts.js"></script>
+      <section class="tech-section">
+      <h2>どう解決したか</h2>
+      <p>「同じ数字を連続で押してはいけない」など複雑なゲームルールを分かりやすくに伝える課題を、<br>ルールに沿っていない場合に画面上部からガイドを出すことで分かりやすさを向上させました。</p>
+    </section>
+
+      <section class="tech-section">
+      <h2>学び</h2>
+      <p>スマホで手軽に遊べるカジュアルゲーム制作を通じて、友人に遊んでもらう喜びを感じました。<br>また、ゲームルールは簡潔で分かりやすくすることの大切さや演出を通じた気持ちよい体験を初心を学びました。</p>
+    </section>
+
+      <section class="tech-section" id="awards">
+        <h2>実績</h2>
+        <ul class="award-list">
+          <li><span>Unityユースクリエイターカップ 2021</span> <strong>ブロンズアワード</strong></li>
+        </ul>
+      </section>
+    </div>
+    <nav class="work-related" aria-label="他の作品">
+      <a class="work-back" href="../#app">作品一覧へ戻る</a>
+    </nav>
+  </main>
+  <script src="../work-catalog.js"></script>
+  <script src="../work-detail.js"></script>
   <script src="../../js/menu.js"></script>
-<nav aria-label="パンくずリスト" style="max-width:1100px;margin:24px auto;padding:0 20px;line-height:1.8"><a href="../">ポートフォリオ</a> / <a href="../works-noscript.html">作品一覧</a> / <span aria-current="page">脳トレフィーバーブレイク</span></nav>
 </body>
-
 </html>

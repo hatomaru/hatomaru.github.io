@@ -1,0 +1,49 @@
+.fallback-award {
+  display: block;
+  margin: 8px 0;
+  padding: 7px 10px;
+  border-radius: 5px;
+  color: #855000;
+  background: #fff6df;
+  font-size: 13px;
+}
+.fallback-award.finalist { color: #3c5367; background: #eaf1f7; }
+
+.award-list {
+  display: grid;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.award-list li {
+  --honor: #855000;
+  --gold: #aa6807;
+  --paper: #fff6df;
+  display: grid;
+  align-items: center;
+  grid-template-columns: auto 1fr;
+  column-gap: 13px;
+  row-gap: 1px;
+  color: var(--honor);
+}
+.award-list .finalist {
+  --honor: #3c5367;
+  --gold: #456078;
+  --paper: #eaf1f7;
+}
+.award-list li svg {
+  width: 23px;
+  height: 23px;
+  grid-row: 1 / span 2;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  color: var(--gold);
+}
+.award-list li :is(span, strong) { word-break: keep-all; overflow-wrap: anywhere; text-wrap: balance; }
+.award-list li span { font-size: 13px; font-weight: 500; }
+.award-list li strong { color: var(--honor); font-size: 17px; line-height: 1.5; }
+.award-list .awards-more { display: inline; align-self: center; color: #805420; font-size: 12px; font-weight: 600; }
