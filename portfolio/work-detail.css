@@ -384,19 +384,26 @@ html:has(.work-viewer[open]) { overflow: hidden; }
   border-top: 1px solid var(--rule);
 }
 .work-related a { display: flex; align-items: center; gap: 16px; font-weight: 600; font-size: 14px; }
-.work-back { flex-shrink: 0; }
+.work-related:has(.work-prev) {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto minmax(0,1fr);
+}
+.work-next { justify-self: end; }
+.work-prev svg { order: -1; rotate: 180deg; }
+.work-related .work-prev svg { margin: 0 16px 0 0; }
+.work-related:has(.work-prev) .work-back::before { display: none; }
 .work-back::before { rotate: 180deg; width: 21px; height: 21px; }
-.work-next img { width: 96px; height: 73px; object-fit: cover; border-bottom: 5px solid var(--swatch); }
-.work-next span { color: var(--muted); font-size: 12px; }
-.work-next strong { display: block; color: var(--ink); font-size: 20px; }
-.work-next svg { margin-left: 16px; flex-shrink: 0; }
+:is(.work-prev, .work-next) img { width: 96px; height: 73px; object-fit: cover; border-bottom: 5px solid var(--swatch); }
+:is(.work-prev, .work-next) span { color: var(--muted); font-size: 12px; }
+:is(.work-prev, .work-next) strong { display: block; color: var(--ink); font-size: 20px; }
+:is(.work-prev, .work-next) svg { margin-left: 16px; flex-shrink: 0; }
 @media (hover: hover) {
   .work-detail main .work-action:hover, .work-controls button[data-delta]:hover {
     color: white;
     background: var(--tone);
   }
   .work-slides a:hover svg { scale: 1.1; }
-  .work-next:hover strong { text-decoration: underline; text-decoration-color: var(--swatch); text-underline-offset: 6px; }
+  :is(.work-prev, .work-next):hover strong { text-decoration: underline; text-decoration-color: var(--swatch); text-underline-offset: 6px; }
 }
 @media (max-width: 1240px) {
   body.work-detail { padding-top: 71px; }
@@ -440,10 +447,17 @@ html:has(.work-viewer[open]) { overflow: hidden; }
   .work-controls button[data-slide] { width: 7vw; }
   .tech-section p, .tech-desc { font-size: 15px; line-height: 1.95; }
   .tech-name { font-size: 16px; }
-  .work-related { flex-direction: column-reverse; }
-  .work-next { width: 100%; }
-  .work-next strong { font-size: 16px; }
+
+
+  :is(.work-prev, .work-next) strong { font-size: 16px; }
+
+}
+@media (max-width: 900px) {
+  .work-related:has(.work-prev) { grid-template-columns: minmax(0,1fr); gap: 20px; }
+  .work-related .work-back { grid-row: 3; justify-self: center; }
+  .work-related .work-next { width: 100%; }
   .work-next svg { margin-left: auto; }
+  .work-related .work-prev svg { order: 0; margin: 0 0 0 auto; }
 }
 @keyframes work-enter {
   from { opacity: 0; transform: translateY(16px); }

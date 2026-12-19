@@ -267,14 +267,21 @@
       if (!section.querySelector('p')) section.remove();
     }
     if (works.length < 2) return;
-    const next = works[(index + 1) % works.length];
-    const link = document.createElement('a');
-    link.href = '../' + next.link;
-    link.className = 'work-next';
-    link.style.setProperty('--swatch', WorkCatalog.color(next));
-    link.innerHTML = `<img alt="" loading="lazy"><span>次の作品<strong></strong></span>${arrow}`;
-    link.querySelector('strong').textContent = (next.cardTitle || next.title).replace(/<br>/g, ' ');
-    link.querySelector('img').src = '../' + (next.thumbnail || next.image);
-    document.querySelector('.work-related').append(link);
+    const related = document.querySelector('.work-related');
+    function neighbor(offset) {
+      const item = works[(index + offset + works.length) % works.length];
+      const previous = offset < 0;
+      const link = document.createElement('a');
+      link.href = '../' + item.link;
+      link.rel = previous ? 'prev' : 'next';
+      link.className = previous ? 'work-prev' : 'work-next';
+      link.style.setProperty('--swatch', WorkCatalog.color(item));
+      link.innerHTML = `<img alt="" loading="lazy"><span>${previous ? '前の作品' : '次の作品'}<strong></strong></span>${arrow}`;
+      link.querySelector('strong').textContent = (item.cardTitle || item.title).replace(/<br>/g, ' ');
+      link.querySelector('img').src = '../' + (item.thumbnail || item.image);
+      return link;
+    }
+    related.prepend(neighbor(-1));
+    related.append(neighbor(1));
   }).catch(error => console.warn('作品一覧を取得できませんでした', error));
 })();
