@@ -555,6 +555,15 @@
       "youtubeUrl": "https://www.youtube.com/live/MvqzAEUUHME?si=bJNUFztGMFFPP2K_&t=2535",
       "thumbnail": "https://img.youtube.com/vi/MvqzAEUUHME/hqdefault.jpg"
     },
+   {
+      "date": "2023.12",
+      "badgeText": "受賞",
+      "badgeClass": "presentation",
+      "title": "ゲームクリエイター甲子園 2023 発表授賞式",
+      "desc": "「BlockWorld Ai」でU-18総合大賞を受賞した、ゲームクリエイター甲子園2023の発表授賞式の映像です。",
+      "youtubeUrl": "https://www.youtube.com/live/ZdaWwlfpGgk?si=AwmZCfkvRunqGs8E&t=11450",
+      "thumbnail": "https://img.youtube.com/vi/ZdaWwlfpGgk/hqdefault.jpg"
+    },
     {
       "date": "2023.12",
       "badgeText": "発表",
